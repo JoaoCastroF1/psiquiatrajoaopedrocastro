@@ -103,6 +103,7 @@ const Navbar = () => {
           <SiteSearch />
           <a
             href={WA_LINK}
+            data-cta="navbar"
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary text-xs px-5 py-2.5 whitespace-nowrap"
@@ -159,6 +160,7 @@ const Navbar = () => {
           ))}
           <a
             href={WA_LINK}
+            data-cta="menu_mobile"
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary block text-sm text-center mt-4 py-3"

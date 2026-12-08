@@ -94,6 +94,7 @@ const ConditionPage = () => {
             </p>
             <a
               href={WA_LINK}
+              data-cta="hero"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center font-body text-sm uppercase tracking-[0.1em] bg-primary text-primary-foreground px-8 py-4 hover:opacity-90 transition-all hover:shadow-lg"
@@ -234,6 +235,7 @@ const ConditionPage = () => {
             </p>
             <a
               href={WA_LINK}
+              data-cta="cta_final"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center font-body text-sm uppercase tracking-[0.1em] bg-primary-foreground text-primary px-10 py-4 hover:opacity-90 transition-all hover:shadow-lg"

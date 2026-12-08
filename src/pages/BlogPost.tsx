@@ -358,6 +358,7 @@ const BlogPost = () => {
               </p>
               <a
                 href={WA_LINK}
+                data-cta="fim_do_artigo"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block font-body text-sm uppercase tracking-[0.1em] bg-primary text-primary-foreground px-8 py-3.5 hover:opacity-90 transition-opacity"

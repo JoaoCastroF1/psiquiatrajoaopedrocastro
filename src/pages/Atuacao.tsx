@@ -49,6 +49,7 @@ const Atuacao = () => {
         <div className="container mx-auto px-4 text-center">
           <a
             href={WA_LINK}
+            data-cta="cta_final"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center font-body text-sm uppercase tracking-[0.1em] bg-primary text-primary-foreground px-10 py-4 hover:opacity-90 transition-opacity"

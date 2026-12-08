@@ -69,6 +69,7 @@ const Empresas = () => {
               <div className="flex flex-wrap gap-3">
                 <a
                   href={WA_LINK_CORP}
+                  data-cta="hero"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary text-sm px-8 py-4"
@@ -77,6 +78,7 @@ const Empresas = () => {
                 </a>
                 <a
                   href={WA_LINK_CORP}
+                  data-cta="hero_secundario"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-ghost text-sm px-8 py-4"
@@ -231,6 +233,7 @@ const Empresas = () => {
             </p>
             <a
               href={WA_LINK_CORP}
+              data-cta="cta_final"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary text-sm px-10 py-4"

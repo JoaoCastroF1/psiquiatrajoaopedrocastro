@@ -42,6 +42,7 @@ const HeroSection = () => {
             <div className="order-4 flex flex-col sm:flex-row gap-4 mb-8">
               <a
                 href={WA_LINK}
+                data-cta="hero"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary text-sm px-8 py-4"

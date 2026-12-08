@@ -321,6 +321,7 @@ const Avaliacao = () => {
 
                   <a
                     href={buildWhatsAppMessage()}
+                    data-cta="avaliacao_resultado"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-3 font-body text-sm uppercase tracking-[0.1em] bg-primary text-primary-foreground px-8 py-4 hover:opacity-90 transition-opacity w-full justify-center md:w-auto"

@@ -170,6 +170,7 @@ const VestibulandoEspecialista = () => {
             <div className="flex flex-col sm:flex-row gap-3 mt-10">
               <a
                 href={WA_LINK}
+                data-cta="hero"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary text-sm px-8 py-4"
@@ -314,6 +315,7 @@ const VestibulandoEspecialista = () => {
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
                   href={WA_LINK}
+                  data-cta="meio"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary text-sm px-8 py-4"
@@ -438,6 +440,7 @@ const VestibulandoEspecialista = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href={WA_LINK}
+                data-cta="cta_final"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-lime text-sm px-10 py-4"

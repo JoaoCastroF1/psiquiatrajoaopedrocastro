@@ -36,6 +36,7 @@ const CTASection = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href={WA_LINK}
+              data-cta="cta_final"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-lime text-sm px-10 py-4"

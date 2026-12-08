@@ -8,6 +8,7 @@ const WhatsAppButton = () => {
   return (
     <motion.a
       href={WA_LINK}
+      data-cta="botao_flutuante"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Fale conosco pelo WhatsApp"

@@ -667,5 +667,27 @@ export const blogFaqs: Record<string, BlogFaqItem[]> = {
       "question": "Quanto tempo demora o tratamento do TAG fazer efeito?",
       "answer": "Os antidepressivos usados no TAG começam a agir de forma perceptível entre duas e quatro semanas, com resposta mais consistente entre oito e doze semanas. Nas primeiras uma a duas semanas pode haver até um leve aumento da ansiedade, efeito transitório e esperado. A psicoterapia cognitivo-comportamental também mostra ganhos graduais ao longo de dez a vinte sessões."
     }
+  ],
+  "quetiapina-guia-completo": [
+    {
+      "question": "Quetiapina vicia?",
+      "answer": "No sentido farmacológico clássico, não: a quetiapina não produz a tolerância e a busca compulsiva típicas dos benzodiazepínicos. O que existe, e costuma pegar o paciente de surpresa, é o efeito da interrupção abrupta depois de uso continuado, mesmo em dose baixa: insônia de rebote intensa, ansiedade, náusea e mal-estar geral. Por isso a retirada é sempre gradual e orientada pelo médico."
+    },
+    {
+      "question": "Quetiapina é tarja preta?",
+      "answer": "No Brasil, a quetiapina está na lista C1 da Portaria 344/98 e exige receita de controle especial em duas vias, sem a notificação B dos benzodiazepínicos e hipnóticos, que é o que se costuma chamar de tarja preta. A expressão aparece em outro sentido na literatura: desde 2005 a FDA exige um alerta em destaque, conhecido como tarja preta, sobre o aumento de mortalidade com antipsicóticos atípicos em idosos com demência, e a quetiapina está incluída nele."
+    },
+    {
+      "question": "Quetiapina é um benzodiazepínico?",
+      "answer": "Não. A quetiapina pertence à classe dos antipsicóticos atípicos, com ação sobre receptores de dopamina, serotonina, histamina e noradrenalina. A confusão vem do uso: nos últimos quinze anos, a quetiapina em dose baixa passou a ser prescrita como substituta do clonazepam para insônia e ansiedade, embora o mecanismo e o perfil de risco sejam outros."
+    },
+    {
+      "question": "Quetiapina 25 mg serve para dormir?",
+      "answer": "Em 25 mg, a quetiapina age sobretudo como anti-histamínico: dá sono, mas carrega um risco metabólico e de queda de pressão ao levantar que um anti-histamínico comum não tem. Para insônia sem um quadro que justifique antipsicótico, ela não deveria ser primeira nem segunda opção. Terapia cognitivo-comportamental para insônia, melatonina em casos selecionados, doxepina em dose baixa e, quando há componente depressivo, mirtazapina costumam ter perfil de risco menor."
+    },
+    {
+      "question": "Como parar de tomar quetiapina?",
+      "answer": "Com redução gradual, nunca de uma vez. O esquema mais comum diminui 25 a 50 mg a cada uma ou duas semanas, ajustado à dose e ao tempo de uso, sempre com acompanhamento médico. A retirada funciona melhor quando vem junto de uma estratégia para a queixa que motivou a prescrição, seja insônia, ansiedade ou outro quadro, em vez de apenas esperar o sintoma de retirada passar."
+    }
   ]
 };

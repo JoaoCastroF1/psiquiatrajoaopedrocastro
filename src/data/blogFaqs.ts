@@ -689,5 +689,181 @@ export const blogFaqs: Record<string, BlogFaqItem[]> = {
       "question": "Como parar de tomar quetiapina?",
       "answer": "Com redução gradual, nunca de uma vez. O esquema mais comum diminui 25 a 50 mg a cada uma ou duas semanas, ajustado à dose e ao tempo de uso, sempre com acompanhamento médico. A retirada funciona melhor quando vem junto de uma estratégia para a queixa que motivou a prescrição, seja insônia, ansiedade ou outro quadro, em vez de apenas esperar o sintoma de retirada passar."
     }
+  ],
+  "remedio-tarja-preta-quais-sao": [
+    {
+      "question": "Pregabalina é tarja preta?",
+      "answer": "Não. A pregabalina está na lista C1 da Portaria 344/98, tem tarja vermelha e é vendida com receita de controle especial em duas vias, uma delas retida na farmácia. A tarja vermelha não significa ausência de risco: há relatos documentados de uso indevido em doses altas, sobretudo em pessoas com histórico de uso problemático de opioides, o que pede prescrição cuidadosa e acompanhamento."
+    },
+    {
+      "question": "Quetiapina é tarja preta? Ela é um benzodiazepínico?",
+      "answer": "Nenhuma das duas coisas. A quetiapina é um antipsicótico atípico, está na lista C1 da Portaria 344/98, tem tarja vermelha e exige receita de controle especial em duas vias. Os benzodiazepínicos, como clonazepam, alprazolam e diazepam, ficam na lista B1, com tarja preta e notificação de receita azul."
+    },
+    {
+      "question": "Qual a diferença entre receita amarela, azul e branca?",
+      "answer": "A amarela é a Notificação de Receita A, usada para a lista A3 (metilfenidato e lisdexanfetamina), e cobre até 30 dias de tratamento. A azul é a Notificação de Receita B, da lista B1 (benzodiazepínicos e hipnóticos como o zolpidem), e cobre até 60 dias. A chamada receita branca é a receita de controle especial em duas vias, da lista C1 (antidepressivos, antipsicóticos, lítio, pregabalina), que cobre até 60 dias, ou seis meses no caso de anticonvulsivantes. As três valem por 30 dias a partir da emissão, e quantidades maiores exigem justificativa do médico com diagnóstico ou CID."
+    },
+    {
+      "question": "Zolpidem é tarja preta?",
+      "answer": "Sim. O zolpidem está na lista B1 e, desde 1º de agosto de 2024, qualquer dose exige notificação de receita azul; antes, as apresentações de até 10 mg eram vendidas com receita de controle especial. Ele age por mecanismo semelhante ao dos benzodiazepínicos e pode trazer riscos parecidos, o que inclui a necessidade de retirada gradual depois de uso contínuo."
+    },
+    {
+      "question": "Remédio tarja preta vicia mais do que tarja vermelha?",
+      "answer": "Nem sempre. A tarja reflete o grau de controle sanitário, pensado para conter desvio e uso indevido na população. O metilfenidato, da lista A3, não aumentou o risco posterior de abuso de substâncias em crianças com TDAH tratadas, segundo metanálise de 2013, enquanto a pregabalina, de tarja vermelha, tem uso indevido documentado. Nos benzodiazepínicos da B1, a dependência física é esperada com o uso regular e pede retirada gradual, combinada com o médico."
+    }
+  ],
+  "depressao-no-idoso-sinais": [
+    {
+      "question": "Quais são os sintomas de depressão no idoso?",
+      "answer": "Os critérios são os mesmos de qualquer idade, mas no idoso a tristeza aparece menos e ganham peso a perda de interesse, o cansaço, o sono ruim, a lentidão, a falta de apetite com emagrecimento, as queixas físicas sem causa encontrada, a irritabilidade, o descuido com a higiene e as queixas de memória e concentração. Frases como \"já vivi demais\" podem expressar um desejo passivo de morrer e merecem atenção."
+    },
+    {
+      "question": "Como saber se é depressão ou demência no idoso?",
+      "answer": "Nem sempre dá para saber numa única consulta, porque as duas condições se sobrepõem e a depressão pode ser tanto fator de risco quanto sinal inicial de demência. A avaliação reconstrói como os sintomas começaram, examina humor, sono, apetite e cognição e busca causas clínicas. Quando há dúvida, trata-se a depressão e a cognição é reavaliada depois da melhora. Depressão de início tardio com prejuízo cognitivo pede acompanhamento, porque até 40% desses pacientes evoluem para demência em três a cinco anos."
+    },
+    {
+      "question": "Idoso desanimado e sem vontade de nada: o que pode ser?",
+      "answer": "Depressão é a primeira hipótese a investigar, sobretudo quando o desânimo dura semanas e vem com mudanças de sono, apetite ou interesse. Doenças clínicas, efeitos de remédios, AVC e doença de Parkinson (que também se associam à depressão) e o início de uma demência podem produzir um quadro parecido, e por isso a avaliação combina exame clínico, revisão de medicamentos e avaliação psiquiátrica e cognitiva."
+    },
+    {
+      "question": "Antidepressivo é seguro para idoso?",
+      "answer": "É uma das opções mais estudadas nessa faixa etária, e o uso exige escolha cuidadosa e acompanhamento. O idoso tem mais risco de efeitos adversos por causa de outras doenças e da soma de remédios, e por isso a escolha considera interações e o perfil de cada paciente, começando com doses baixas. Numa análise de 372 ensaios submetidos à FDA, o risco de pensamentos ou comportamentos suicidas durante o uso de antidepressivo foi menor do que com placebo nos pacientes acima de 65 anos."
+    },
+    {
+      "question": "Depressão no idoso aumenta o risco de suicídio?",
+      "answer": "Sim. A depressão está presente em cerca de 85% dos idosos que morrem por suicídio, e nessa idade as tentativas são mais letais: estima-se cerca de quatro tentativas para cada morte, contra até 200 entre adultos jovens. Idosos também falam menos sobre pensamentos suicidas. Qualquer menção a se matar, plano ou tentativa pede avaliação imediata; no Brasil, o CVV atende pelo 188, a qualquer hora."
+    }
+  ],
+  "agitacao-na-demencia-o-que-fazer": [
+    {
+      "question": "Por que o idoso com demência fica mais agitado à noite?",
+      "answer": "Raramente há uma causa única. Entram sono desorganizado por cochilos longos durante o dia, dor, desconfortos como bexiga cheia ou intestino preso, efeitos de remédios, falta de atividade durante o dia e mudanças de rotina. Quando a piora noturna é recente e se instalou em poucos dias, a primeira hipótese a afastar é delirium, muitas vezes desencadeado por infecção, desidratação ou medicação nova."
+    },
+    {
+      "question": "Remédio para dormir resolve a agitação noturna na demência?",
+      "answer": "Pode piorar. Sedativos e hipnóticos, incluindo os benzodiazepínicos, estão entre os precipitantes conhecidos de confusão e delirium em quem tem demência, e num cérebro vulnerável uma única dose de remédio para dormir já pode desencadear um quadro confusional. O caminho começa por investigar dor e outras causas e por organizar o sono com rotina, atividade durante o dia e cochilos curtos. Se ainda assim houver indicação de medicação, a escolha é individual e feita por médico que conheça a lista completa de remédios do paciente."
+    },
+    {
+      "question": "Antipsicótico em idoso com demência é perigoso?",
+      "answer": "Tem risco real e precisa de indicação clara. Nos ensaios controlados reunidos em metanálise, a mortalidade com antipsicóticos atípicos foi de 3,5% contra 2,3% com placebo em dez a doze semanas, e há aumento de risco de AVC, sonolência e piora cognitiva. O uso fica reservado a psicose ou agressividade com risco para o paciente ou para outras pessoas, ou a casos em que as outras medidas falharam, sempre na menor dose eficaz, com prazo e reavaliação para tentar retirar."
+    },
+    {
+      "question": "Agressividade no Alzheimer tem tratamento?",
+      "answer": "Tem. O primeiro passo é entender o contexto: em que situação a agressividade aparece (banho, troca de roupa, visitas, fim do dia), se há dor, infecção ou remédio novo, e como a pessoa está sendo abordada. Tratamento da dor e de doenças clínicas, ajustes na comunicação e na rotina e orientação ao cuidador resolvem parte dos casos. Quando a agressividade coloca alguém em risco, a medicação pode entrar mais cedo, como ponte, enquanto a causa é investigada."
+    },
+    {
+      "question": "Quando levar o idoso com demência agitado ao pronto-socorro?",
+      "answer": "Quando a mudança é brusca, em horas ou poucos dias, e vem com sonolência ou confusão que vai e volta, febre, falta de ar, queda com batida na cabeça, fraqueza de um lado do corpo, fala enrolada ou recusa de água e comida, ou quando a agitação coloca o idoso ou outras pessoas em risco. Esses sinais sugerem delirium ou outra emergência clínica, e a avaliação não deve esperar a próxima consulta."
+    }
+  ],
+  "donepezila-para-que-serve": [
+    {
+      "question": "Donepezila 5 mg ou 10 mg: qual é melhor?",
+      "answer": "A dose de manutenção habitual é 10 mg, alcançada depois de cerca de quatro semanas com 5 mg. Nos estudos, 10 mg trouxe benefício cognitivo um pouco maior, mas também mais efeitos adversos e mais abandono do tratamento. Para quem não tolera a subida, 5 mg continua sendo uma dose eficaz, e a escolha depende da tolerância de cada paciente."
+    },
+    {
+      "question": "Quanto tempo a donepezila demora para fazer efeito?",
+      "answer": "Os estudos avaliaram a resposta entre 12 e 26 semanas, e esse é o prazo razoável para julgar o tratamento. O resultado mais comum é um período de estabilidade, com o paciente um pouco melhor do que estaria sem o remédio. Melhora evidente em poucas semanas é rara, e a ausência dela não significa que o remédio falhou."
+    },
+    {
+      "question": "Quais são os efeitos colaterais mais comuns da donepezila?",
+      "answer": "Náusea, diarreia e vômito são os mais frequentes, em geral leves e passageiros. Insônia, pesadelos, perda de apetite e perda de peso também aparecem. O efeito que mais pede atenção no idoso é a redução da frequência cardíaca, que pode causar tontura, desmaio e queda; qualquer um desses sinais deve ser comunicado ao médico."
+    },
+    {
+      "question": "Donepezila pode ser tomada de manhã?",
+      "answer": "Pode. Muitas prescrições colocam a dose à noite, mas, quando surgem insônia, sonhos vívidos ou pesadelos, a mudança para a manhã costuma ser a primeira medida. Em relatos clínicos, os pesadelos estiveram ligados à tomada noturna e não apareceram com a tomada matinal."
+    },
+    {
+      "question": "Posso parar a donepezila de uma vez?",
+      "answer": "A retirada por conta própria não é recomendada. Os estudos de retirada sugerem que interromper o tratamento pode piorar cognição, comportamento e funcionalidade em relação a continuar. Efeitos adversos importantes justificam reduzir ou suspender, e a decisão leva em conta o estágio da doença e os objetivos do cuidado, sempre com o médico."
+    }
+  ],
+  "memantina-para-que-serve": [
+    {
+      "question": "Para que serve a memantina?",
+      "answer": "A memantina trata os sintomas da doença de Alzheimer nas fases moderada e grave, com benefício pequeno sobre cognição, atividades diárias e comportamento. Na fase leve, os estudos não mostraram benefício. Ela age sobre o glutamato, por um mecanismo diferente do da donepezila e da rivastigmina."
+    },
+    {
+      "question": "Pode tomar memantina com donepezila?",
+      "answer": "Pode, e a associação é frequente no Alzheimer moderado a grave. Um ensaio de 2004 mostrou benefício ao acrescentar memantina em quem já usava donepezila; outro, de 2012, não encontrou vantagem significativa da combinação sobre a donepezila sozinha. O ganho adicional, quando existe, é pequeno, e a decisão é individual."
+    },
+    {
+      "question": "Como é a titulação da memantina?",
+      "answer": "A dose sobe 5 mg por semana: 5 mg na primeira, 10 mg na segunda, 15 mg na terceira e 20 mg por dia a partir da quarta semana. Na insuficiência renal grave, a dose-alvo cai para 10 mg por dia. A titulação segue a orientação do médico e a bula do produto prescrito."
+    },
+    {
+      "question": "Memantina dá tontura ou sono?",
+      "answer": "Tontura é o efeito adverso que mais aparece acima do placebo, em torno de 6% contra 4%, seguida de dor de cabeça. No conjunto, a frequência de efeitos adversos é muito parecida com a do placebo. Sonolência ou confusão nova depois de um aumento de dose deve ser comunicada ao médico."
+    },
+    {
+      "question": "Quem tem problema nos rins pode usar memantina?",
+      "answer": "Pode, com ajuste. A memantina é eliminada pelos rins, e na insuficiência renal grave a dose-alvo recomendada é de 10 mg por dia. Na insuficiência leve e moderada, o estudo de farmacocinética de referência não indicou necessidade de ajuste, mas a função renal deve ser conhecida antes de começar."
+    }
+  ],
+  "rivastigmina-adesivo-para-que-serve": [
+    {
+      "question": "Onde colar o adesivo de rivastigmina?",
+      "answer": "Na parte superior das costas, no braço ou no peito, sobre pele limpa, seca, sem pelos e sem feridas. Nessas regiões a absorção foi maior e a irritação menos frequente nos estudos. O local deve mudar todos os dias, e o mesmo ponto exato não deve ser repetido antes de 14 dias."
+    },
+    {
+      "question": "Qual a diferença entre os adesivos de 4,6 mg, 9,5 mg e 13,3 mg?",
+      "answer": "É a quantidade de rivastigmina liberada em 24 horas. O de 4,6 mg é a dose inicial; o de 9,5 mg, usado a partir de quatro semanas, é a dose de manutenção habitual; o de 13,3 mg é opção para quem tolera bem e segue piorando, e mostrou benefício na fase grave do Alzheimer."
+    },
+    {
+      "question": "Pode tomar banho com o adesivo de rivastigmina?",
+      "answer": "Pode. Nos estudos, os pacientes tomaram banho, nadaram e mantiveram as atividades habituais com o adesivo, inclusive em países de clima quente. O que nunca se deve fazer é colocar dois adesivos ao mesmo tempo, nem para compensar um que descolou ou foi esquecido."
+    },
+    {
+      "question": "O que fazer se o adesivo ficar alguns dias sem ser usado?",
+      "answer": "Se a interrupção passar de três dias, o reinício costuma ser pela dose de 4,6 mg/24 h, com nova subida gradual, conforme orientação médica. Num esquecimento pontual, aplica-se um novo adesivo e retoma-se a rotina, sem dose extra para compensar."
+    },
+    {
+      "question": "A rivastigmina serve para Parkinson?",
+      "answer": "Serve para a demência associada à doença de Parkinson, indicação apoiada por um ensaio com 541 pacientes que mostrou melhora cognitiva e funcional moderada. O estudo usou cápsulas, e a piora do tremor apareceu em cerca de 10% dos tratados, ponto a acompanhar em quem já tem tremor importante. Ela não trata os sintomas motores do Parkinson."
+    }
+  ],
+  "o-que-e-psicogeriatria": [
+    {
+      "question": "Qual a diferença entre psicogeriatra e geriatra?",
+      "answer": "O geriatra é o clínico do idoso e acompanha a saúde global: pressão, diabetes, coração, quedas, fragilidade e o conjunto das medicações clínicas. O psicogeriatra é o psiquiatra com formação específica no envelhecimento e cuida de humor, ansiedade, psicose, sono, comportamento e cognição, incluindo os sintomas comportamentais das demências. Os dois costumam acompanhar o mesmo paciente, em conversa entre si."
+    },
+    {
+      "question": "A partir de que idade se procura um psicogeriatra?",
+      "answer": "Não existe idade de corte rígida. A psicogeriatria costuma atender pessoas a partir dos 60 anos, mas o que define a indicação é o quadro: sintomas psiquiátricos que começam tarde na vida, depressão ou ansiedade em quem já tem várias doenças clínicas e muitas medicações, alterações de memória ou de comportamento, e transtornos psiquiátricos antigos que passaram a exigir ajuste com o envelhecimento."
+    },
+    {
+      "question": "Como é a primeira consulta com o psicogeriatra?",
+      "answer": "Dura entre 60 e 90 minutos e inclui conversa com o paciente e com quem convive com ele, rastreio cognitivo com testes aplicados no consultório e revisão de todas as medicações em uso. Vale levar as caixas ou receitas dos remédios, inclusive os comprados sem prescrição, e os exames recentes. Exames de sangue e de imagem são pedidos quando a história indica."
+    },
+    {
+      "question": "O psicogeriatra atende em casa?",
+      "answer": "Sim. A consulta domiciliar em Belo Horizonte é indicada para idosos com mobilidade reduzida, demência avançada ou recusa em sair de casa, e segue a mesma estrutura da consulta no consultório, com a vantagem de mostrar o ambiente em que o paciente vive. A telemedicina pode complementar o acompanhamento quando o quadro permite."
+    },
+    {
+      "question": "Depressão no idoso pode parecer demência?",
+      "answer": "Pode. Na chamada pseudodemência depressiva, a depressão produz esquecimento, lentidão e confusão que imitam um quadro demencial, e os sintomas cognitivos melhoram quando a depressão é tratada. Por isso a avaliação de memória no idoso investiga humor, sono e medicações antes de concluir pelo diagnóstico de demência."
+    }
+  ],
+  "bipolaridade-ciclagem-rapida": [
+    {
+      "question": "O que é ciclagem rápida no transtorno bipolar?",
+      "answer": "É um especificador de curso do DSM-5, usado quando a pessoa com transtorno bipolar tipo I ou II tem quatro ou mais episódios de humor (mania, hipomania ou depressão maior) em doze meses. Cada episódio precisa preencher os critérios completos de duração e intensidade, de modo que oscilações de humor ao longo do mesmo dia não entram na contagem."
+    },
+    {
+      "question": "Quantas pessoas com transtorno bipolar têm ciclagem rápida?",
+      "answer": "Depende da amostra e do período avaliado. Uma metanálise de 2003 encontrou ciclagem rápida em 16,3% dos pacientes bipolares atendidos de forma consecutiva, e uma revisão sistemática de 2014 relatou prevalência em um ano entre 5% e 33%. O padrão é um pouco mais comum em mulheres e no transtorno bipolar tipo II."
+    },
+    {
+      "question": "Antidepressivo piora a ciclagem rápida?",
+      "answer": "Pode piorar. No STEP-BD, entre os pacientes que mantiveram antidepressivo associado ao estabilizador, os que tinham ciclagem rápida tiveram cerca de três vezes mais episódios depressivos por ano do que os demais. Por isso, diante desse padrão, o antidepressivo costuma ser revisto e, quando indicado, retirado de forma gradual, sempre com acompanhamento médico."
+    },
+    {
+      "question": "Qual o remédio para ciclagem rápida?",
+      "answer": "Não há um remédio único. Lítio, lamotrigina e quetiapina têm dados nesse padrão de curso, e a combinação de medicamentos é frequente porque a resposta à monoterapia tende a ser parcial. A escolha depende do polo que predomina, das comorbidades, dos efeitos colaterais e da história de resposta de cada paciente, e nunca deve ser feita ou alterada por conta própria."
+    },
+    {
+      "question": "Tireoide pode causar ciclagem rápida?",
+      "answer": "O hipotireoidismo aparece associado à ciclagem rápida em metanálise e revisão sistemática, e pode contribuir para a instabilidade do humor em pessoas vulneráveis, embora não seja a única explicação. Por isso a função tireoidiana (TSH e T4 livre) é dosada na investigação e ao longo do tratamento, com atenção maior em quem usa lítio."
+    }
   ]
 };

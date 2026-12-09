@@ -7,6 +7,9 @@ export interface BlogHub {
   description: string;
   metaDescription: string;
   tags: BlogTag[];
+  // Posts de outras tags que também pertencem ao tema (sem mudar a tag deles).
+  extraSlugs?: string[];
+  extraTitle?: string;
 }
 
 export const blogHubs: BlogHub[] = [
@@ -49,6 +52,22 @@ export const blogHubs: BlogHub[] = [
     metaDescription:
       "Guia completo sobre depressão: sintomas, diagnóstico, distimia, depressão resistente, depressão em homens e o que a ciência diz sobre o tratamento.",
     tags: ["Depressão"],
+  },
+  {
+    slug: "transtorno-bipolar",
+    title: "Transtorno Bipolar",
+    highlight: "Bipolaridade e estabilizadores do humor",
+    description:
+      "Artigos sobre transtorno bipolar: sintomas, tipos, ciclagem rápida e as medicações que estabilizam o humor, como lamotrigina, lítio e quetiapina.",
+    metaDescription:
+      "Transtorno bipolar: sintomas, tipos e ciclagem rápida, e o tratamento com lamotrigina, lítio e quetiapina, com base na evidência científica atual.",
+    tags: ["Transtorno Bipolar"],
+    extraSlugs: [
+      "lamotrigina-transtorno-bipolar",
+      "litio-sal-bipolar-gold-standard",
+      "quetiapina-guia-completo",
+    ],
+    extraTitle: "Medicações",
   },
   {
     slug: "sono",

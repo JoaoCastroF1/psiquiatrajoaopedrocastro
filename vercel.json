@@ -85,6 +85,26 @@
       "source": "/blog/alprazolam-xanax-panico-anxiety",
       "destination": "/blog/alprazolam-xanax-panico",
       "permanent": true
+    },
+    {
+      "source": "/blog/clonazepam-rivotril-para-serve",
+      "destination": "/blog/clonazepam-rivotril-para-que-serve",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lamotrigine-transtorno-bipolar",
+      "destination": "/blog/lamotrigina-transtorno-bipolar",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lamotrigine-an-update-on-its-role-in-bipolar-disorder",
+      "destination": "/blog/lamotrigina-transtorno-bipolar",
+      "permanent": true
+    },
+    {
+      "source": "/lamotrigina-transtorno-bipolar",
+      "destination": "/blog/lamotrigina-transtorno-bipolar",
+      "permanent": true
     }
   ],
   "headers": [

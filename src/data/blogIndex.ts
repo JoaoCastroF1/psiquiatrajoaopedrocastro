@@ -34,6 +34,102 @@ export interface BlogPostMeta {
 // o conteudo completo do blog no bundle de todas as paginas.
 export const blogIndex: BlogPostMeta[] = [
   {
+    "slug": "remedio-bipolar-que-nao-engorda",
+    "tag": "Psicofarmacologia",
+    "title": "Remédio para bipolar que não engorda: o efeito de cada estabilizador no peso",
+    "metaTitle": "Remédio para bipolar que não engorda: comparação",
+    "metaDescription": "Lamotrigina, lítio, valproato, quetiapina, aripiprazol e lurasidona comparados no peso: quais engordam mais, quais quase não engordam e como escolher.",
+    "excerpt": "O ganho de peso está entre as razões mais comuns para abandonar o tratamento do transtorno bipolar. Uma comparação dos estabilizadores e antipsicóticos usados no Brasil pelo efeito no peso, e o que conta na escolha além da balança.",
+    "date": "09 Dez 2026",
+    "readTime": "5 min de leitura",
+    "keywords": [
+      "remédio para bipolar que não engorda",
+      "estabilizador de humor que não engorda",
+      "remédio para transtorno bipolar que não engorda",
+      "lamotrigina engorda",
+      "lítio engorda",
+      "valproato engorda",
+      "depakote engorda",
+      "quetiapina engorda",
+      "aripiprazol engorda",
+      "lurasidona engorda",
+      "olanzapina engorda",
+      "transtorno bipolar ganho de peso"
+    ]
+  },
+  {
+    "slug": "remedio-tarja-preta-receita-controlada",
+    "tag": "Psicofarmacologia",
+    "title": "Remédio tarja preta: o que significa e qual receita cada psiquiátrico exige",
+    "metaTitle": "Remédio tarja preta: o que é e tipos de receita",
+    "metaDescription": "O que significa tarja preta, quais remédios psiquiátricos a têm e a diferença entre receita azul, amarela e branca de controle especial, com exemplos.",
+    "excerpt": "Tarja preta, tarja vermelha, receita azul, amarela e branca em duas vias: o que cada uma significa, por que antidepressivos e calmantes ficam em grupos diferentes e o que muda com a receita eletrônica.",
+    "date": "09 Dez 2026",
+    "readTime": "4 min de leitura",
+    "keywords": [
+      "remédio tarja preta",
+      "o que é tarja preta",
+      "diferença entre tarja preta e tarja vermelha",
+      "receita azul",
+      "receita amarela",
+      "receita de controle especial",
+      "receita branca duas vias",
+      "quais remédios precisam de receita azul",
+      "antidepressivo é tarja preta",
+      "pregabalina é tarja preta",
+      "quetiapina é tarja preta",
+      "receita digital remédio controlado"
+    ]
+  },
+  {
+    "slug": "remedios-para-alzheimer",
+    "tag": "Psicogeriatria",
+    "title": "Remédios para Alzheimer: donepezila, rivastigmina, memantina e os novos anticorpos",
+    "metaTitle": "Remédios para Alzheimer: o que cada um faz",
+    "metaDescription": "Donepezila, rivastigmina, galantamina e memantina: o que fazem, efeitos colaterais, quais o SUS fornece e para quem servem donanemabe e lecanemabe.",
+    "excerpt": "Os remédios para Alzheimer ajudam a estabilizar memória e autonomia por um período e podem aliviar o dia a dia da família, sem curar a doença. O que esperar de cada um, como funcionam os novos anticorpos e o que o SUS oferece.",
+    "date": "09 Dez 2026",
+    "readTime": "5 min de leitura",
+    "keywords": [
+      "remédio para alzheimer",
+      "remédios para alzheimer",
+      "donepezila para que serve",
+      "rivastigmina adesivo",
+      "memantina para que serve",
+      "galantamina",
+      "donanemabe",
+      "lecanemabe",
+      "kisunla",
+      "leqembi",
+      "remédio para alzheimer sus",
+      "tratamento do alzheimer"
+    ]
+  },
+  {
+    "slug": "agitacao-agressividade-alzheimer",
+    "tag": "Psicogeriatria",
+    "title": "Agitação e agressividade no Alzheimer: causas e o que a família pode fazer",
+    "metaTitle": "Agressividade no Alzheimer: o que fazer",
+    "metaDescription": "Por que a pessoa com Alzheimer fica agitada ou agressiva, como investigar dor, infecção e remédios, o que fazer na hora da crise e quando a medicação entra.",
+    "excerpt": "Agitação, agressividade e confusão no fim da tarde estão entre os sintomas mais difíceis do Alzheimer para quem cuida. Por que acontecem, o que investigar antes de qualquer remédio e como agir na hora da crise.",
+    "date": "09 Dez 2026",
+    "readTime": "5 min de leitura",
+    "keywords": [
+      "agressividade no alzheimer",
+      "alzheimer agressivo o que fazer",
+      "agitação no alzheimer",
+      "idoso com demência agressivo",
+      "síndrome do pôr do sol",
+      "alzheimer agitação à noite",
+      "como lidar com idoso com alzheimer",
+      "remédio para agitação no idoso",
+      "cuidador de alzheimer",
+      "alzheimer acha que estão roubando",
+      "antipsicótico na demência",
+      "delirium no idoso"
+    ]
+  },
+  {
     "slug": "lamotrigina-transtorno-bipolar",
     "tag": "Psicofarmacologia",
     "title": "Lamotrigina no transtorno bipolar: para que serve, titulação lenta e efeitos",
@@ -132,16 +228,17 @@ export const blogIndex: BlogPostMeta[] = [
   {
     "slug": "antidepressivo-engorda-ganho-de-peso",
     "tag": "Psicofarmacologia",
-    "title": "Antidepressivo engorda? O que esperar de cada medicação e o que fazer",
-    "metaTitle": "Antidepressivo engorda? Panorama por medicação",
-    "metaDescription": "Antidepressivo engorda? Compare mirtazapina, paroxetina, sertralina, escitalopram, bupropiona e fluoxetina, e saiba o que fazer quando o peso sobe.",
-    "excerpt": "Alguns antidepressivos engordam de fato, outros são neutros e um ou outro se associa a leve perda de peso. Apresento o panorama honesto por medicação, os mecanismos por trás do ganho e o que fazer — sem trocar remédio por conta própria.",
+    "title": "Antidepressivo engorda? O efeito de cada remédio no peso, em tabela",
+    "metaTitle": "Antidepressivo que não engorda: tabela por remédio",
+    "metaDescription": "Quais antidepressivos engordam mais, quais são neutros e qual tende a reduzir o peso: tabela com mirtazapina, paroxetina, sertralina, bupropiona e outros.",
+    "excerpt": "Alguns antidepressivos engordam de fato, outros são neutros e um ou outro se associa a leve perda de peso. Uma tabela por remédio, os mecanismos por trás do ganho e o que fazer sem trocar de medicação por conta própria.",
     "date": "28 Jun 2026",
     "readTime": "7 min de leitura",
     "keywords": [
       "antidepressivo engorda",
-      "qual antidepressivo mais engorda",
       "antidepressivo que não engorda",
+      "qual antidepressivo mais engorda",
+      "antidepressivo que menos engorda",
       "sertralina engorda",
       "escitalopram engorda",
       "mirtazapina ganho de peso",
@@ -149,9 +246,9 @@ export const blogIndex: BlogPostMeta[] = [
       "bupropiona emagrece",
       "fluoxetina e peso",
       "ganho de peso com antidepressivo o que fazer",
-      "antidepressivo e metabolismo",
-      "remédio para depressão que emagrece"
-    ]
+      "remédio para depressão que não engorda"
+    ],
+    "lastModified": "09 Dez 2026"
   },
   {
     "slug": "depressao-em-homens-sinais",
@@ -492,9 +589,9 @@ export const blogIndex: BlogPostMeta[] = [
     "slug": "quanto-custa-consulta-psiquiatra-particular",
     "tag": "Psiquiatria",
     "title": "Quanto custa uma consulta com psiquiatra particular? O que explica a variação de valores",
-    "metaTitle": "Quanto custa consulta com psiquiatra particular?",
-    "metaDescription": "Quanto custa uma consulta com psiquiatra: faixas de valores no Brasil, por que consultas longas custam mais e como reembolso e IR reduzem o custo real.",
-    "excerpt": "Os valores de consulta psiquiátrica particular no Brasil variam várias vezes entre um extremo e outro — e essa variação tem lógica. Explico o que está por trás do preço, por que uma boa avaliação inicial é longa, e como reembolso do plano e dedução no IR mudam a conta real.",
+    "metaTitle": "Quanto custa consulta com psiquiatra particular: valores e reembolso",
+    "metaDescription": "Consulta com psiquiatra particular custa de cerca de R$ 200 a R$ 1.500 no Brasil, conforme duração e experiência. Como reembolso e IR reduzem o custo real.",
+    "excerpt": "Os valores de consulta psiquiátrica particular no Brasil variam várias vezes entre um extremo e outro, e essa variação tem lógica. Explico o que está por trás do preço, por que uma boa avaliação inicial é longa, e como reembolso do plano e dedução no IR mudam a conta real.",
     "date": "18 Jun 2026",
     "readTime": "7 min de leitura",
     "keywords": [
@@ -509,7 +606,8 @@ export const blogIndex: BlogPostMeta[] = [
       "quanto tempo dura consulta psiquiátrica",
       "frequência de retorno psiquiatra",
       "primeira consulta psiquiatra preço"
-    ]
+    ],
+    "lastModified": "09 Dez 2026"
   },
   {
     "slug": "desvenlafaxina-pristiq-para-que-serve",
@@ -1051,21 +1149,27 @@ export const blogIndex: BlogPostMeta[] = [
   {
     "slug": "demencia-sinais-precoces",
     "tag": "Psicogeriatria",
-    "title": "Sinais precoces de demência: quando o esquecimento deixa de ser normal",
-    "metaTitle": "Sinais de demência: esquecimento normal ou Alzheimer?",
-    "metaDescription": "Esquecer onde deixou a chave é normal; esquecer para que ela serve, não. Os sinais precoces que diferenciam envelhecimento saudável de demência e quando investigar.",
+    "title": "Sinais de Alzheimer e de demência: quando o esquecimento deixa de ser normal",
+    "metaTitle": "Sinais de Alzheimer: quando o esquecimento preocupa",
+    "metaDescription": "Os primeiros sinais de Alzheimer e de outras demências, o que separa o esquecimento da idade de um quadro que pede avaliação e as causas tratáveis a investigar.",
     "keywords": [
+      "sinais de alzheimer",
+      "primeiros sinais de alzheimer",
+      "sintomas de alzheimer",
       "sinais de demência",
-      "Alzheimer sintomas iniciais",
-      "esquecimento idoso",
-      "perda de memória quando se preocupar",
-      "declínio cognitivo leve",
-      "demência diagnóstico precoce",
-      "avaliação cognitiva idoso"
+      "esquecimento normal ou alzheimer",
+      "alzheimer sintomas iniciais",
+      "comprometimento cognitivo leve",
+      "demência ou depressão",
+      "exame para alzheimer",
+      "como saber se é alzheimer",
+      "avaliação de memória",
+      "psicogeriatra"
     ],
-    "excerpt": "Esquecer onde deixou a chave é uma coisa. Esquecer para que serve a chave é outra. Veja o que separa envelhecimento normal de declínio cognitivo patológico.",
+    "excerpt": "Os primeiros sinais de Alzheimer e de outras demências, o que diferencia o esquecimento esperado da idade, as causas tratáveis que imitam demência e como é feita a avaliação de memória.",
     "date": "25 Fev 2026",
-    "readTime": "8 min de leitura"
+    "readTime": "5 min de leitura",
+    "lastModified": "09 Dez 2026"
   },
   {
     "slug": "toc-transtorno-obsessivo-compulsivo",
@@ -1212,12 +1316,27 @@ export const blogIndex: BlogPostMeta[] = [
   {
     "slug": "escitalopram-cipralex-ansiedade",
     "tag": "Psicofarmacologia",
-    "title": "Escitalopram: por que virou o ISRS de uso mais frequente",
-    "metaTitle": "Escitalopram: o ISRS de escolha em vários cenários",
-    "metaDescription": "Escitalopram tem dose-resposta linear, poucas interações e perfil de tolerabilidade favorável. Por que se consolidou como ISRS padrão em ansiedade e depressão.",
-    "excerpt": "Lançado em 2002, em uma década virou o ISRS mais escolhido em vários cenários clínicos. A combinação de eficácia, tolerabilidade e poucas interações explica boa parte do movimento, mas existem ressalvas que vale conhecer.",
+    "title": "Escitalopram (Lexapro): para que serve, doses, efeitos colaterais e como parar",
+    "metaTitle": "Escitalopram (Lexapro): para que serve e efeitos",
+    "metaDescription": "Escitalopram (Lexapro) trata depressão, ansiedade, pânico e TOC. Doses de 10 a 20 mg, quanto tempo leva para agir, efeitos colaterais, peso e como parar.",
+    "excerpt": "O escitalopram é um dos antidepressivos mais receitados do país, para depressão e para os transtornos de ansiedade. Para que serve, como a dose é ajustada, o que esperar das primeiras semanas e por que a retirada precisa ser gradual.",
     "date": "22 Abr 2026",
-    "readTime": "8 min de leitura"
+    "readTime": "6 min de leitura",
+    "lastModified": "09 Dez 2026",
+    "keywords": [
+      "escitalopram para que serve",
+      "lexapro para que serve",
+      "escitalopram dose",
+      "escitalopram 10 mg",
+      "escitalopram 20 mg",
+      "escitalopram efeitos colaterais",
+      "escitalopram engorda",
+      "escitalopram dá sono",
+      "quanto tempo o escitalopram demora para fazer efeito",
+      "como parar escitalopram",
+      "escitalopram ansiedade",
+      "escitalopram precisa de receita"
+    ]
   },
   {
     "slug": "venlafaxina-efexor-ansiedade-severa",
@@ -1269,25 +1388,27 @@ export const blogIndex: BlogPostMeta[] = [
   {
     "slug": "alprazolam-xanax-panico",
     "tag": "Psicofarmacologia",
-    "title": "Alprazolam (Frontal): o benzodiazepínico de meia-vida curta e por que ele costuma virar problema no Brasil",
-    "metaTitle": "Alprazolam: como funciona, riscos e descontinuação",
-    "metaDescription": "Alprazolam tem meia-vida curta, alta tolerância e dependência. Indicado em pânico agudo por curtos períodos. Como descontinuar e por que o uso crônico no Brasil é problema clínico.",
-    "excerpt": "Por que o perfil farmacocinético do alprazolam o torna particularmente difícil de descontinuar, em quais situações ele ainda faz sentido clinicamente e por que o uso crônico disseminado no Brasil é um problema de saúde pública.",
+    "title": "Alprazolam (Frontal): para que serve, quanto tempo dura o efeito, riscos e como parar",
+    "metaTitle": "Alprazolam (Frontal): para que serve e riscos",
+    "metaDescription": "Alprazolam (Frontal) age rápido no pânico e na ansiedade, e o efeito curto favorece a dependência. Para que serve, receita azul, riscos e como parar.",
+    "excerpt": "O alprazolam alivia a ansiedade em minutos, e é essa rapidez, somada ao efeito curto, que torna o uso prolongado arriscado. Para que serve, por quanto tempo faz sentido usar e como é feita a retirada quando ele já virou hábito.",
     "date": "06 Mai 2026",
-    "readTime": "7 min de leitura",
+    "readTime": "4 min de leitura",
     "keywords": [
-      "alprazolam",
-      "alprazolam Frontal",
-      "alprazolam efeitos colaterais",
-      "alprazolam dependência",
-      "alprazolam retirada",
-      "alprazolam ansiedade",
-      "alprazolam pânico",
-      "benzodiazepínico curto",
-      "Xanax",
-      "como parar de tomar alprazolam",
-      "tolerância benzodiazepínico"
-    ]
+      "alprazolam para que serve",
+      "frontal para que serve",
+      "alprazolam 0,5 mg",
+      "alprazolam 1 mg",
+      "frontal vicia",
+      "alprazolam vicia",
+      "alprazolam dá sono",
+      "quanto tempo dura o efeito do alprazolam",
+      "como parar alprazolam",
+      "alprazolam receita azul",
+      "frontal xr",
+      "alprazolam ou clonazepam"
+    ],
+    "lastModified": "09 Dez 2026"
   },
   {
     "slug": "melatonina-sono-sincronizacao",
@@ -1335,21 +1456,27 @@ export const blogIndex: BlogPostMeta[] = [
   {
     "slug": "como-saber-se-tenho-tdah",
     "tag": "TDAH",
-    "title": "Como saber se tenho TDAH? Sinais, diagnóstico e o que fazer",
-    "metaTitle": "Como saber se tenho TDAH? Sinais e diagnóstico",
-    "metaDescription": "Como saber se tenho TDAH? Critérios do DSM-5, diagnóstico clínico em adultos e por que o autodiagnóstico via TikTok atrasa o tratamento.",
+    "title": "Como saber se tenho TDAH? Sinais em adultos e como é feito o diagnóstico",
+    "metaTitle": "Como saber se tenho TDAH? Sinais em adultos",
+    "metaDescription": "Como saber se é TDAH ou distração comum: os sinais em adultos, o que o DSM-5 exige, o papel dos testes e o que imita o transtorno, como ansiedade e sono ruim.",
     "keywords": [
-      "como saber se tenho TDAH",
-      "teste TDAH adulto",
-      "sintomas de TDAH",
-      "diagnóstico TDAH",
-      "TDAH adulto",
-      "quem diagnostica TDAH",
-      "psiquiatra TDAH"
+      "como saber se tenho tdah",
+      "tdah em adultos sintomas",
+      "sinais de tdah em adultos",
+      "teste de tdah",
+      "asrs tdah",
+      "diagnóstico de tdah em adultos",
+      "tdah ou ansiedade",
+      "tdah desatento",
+      "avaliação neuropsicológica tdah",
+      "tdah tem tratamento",
+      "psiquiatra para tdah",
+      "tdah adulto o que fazer"
     ],
-    "excerpt": "Desatenção, procrastinação e dificuldade de organização fazem parte do TDAH ou são apenas hábitos? Entenda como o diagnóstico é feito e por que autodiagnóstico por vídeos pode ser perigoso.",
+    "excerpt": "Distração ocasional faz parte da vida de qualquer adulto, e o TDAH aparece como um padrão que vem da infância e cobra caro em vários contextos. Os sinais em adultos, como o diagnóstico é feito e o que costuma ser confundido com o transtorno.",
     "date": "13 Abr 2026",
-    "readTime": "8 min de leitura"
+    "readTime": "5 min de leitura",
+    "lastModified": "09 Dez 2026"
   },
   {
     "slug": "psiquiatra-ou-psicologo-qual-procurar",

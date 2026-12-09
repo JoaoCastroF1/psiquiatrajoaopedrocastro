@@ -8,6 +8,182 @@ export interface BlogFaqItem {
 // Cada bloco vira uma secao visivel no artigo + schema FAQPage (JSON-LD),
 // o que ajuda featured snippets no Google e citacao por assistentes de IA.
 export const blogFaqs: Record<string, BlogFaqItem[]> = {
+  "agitacao-agressividade-alzheimer": [
+    {
+      "question": "Por que o idoso com Alzheimer fica agressivo?",
+      "answer": "Na maioria das vezes, por algo que ele não consegue explicar: dor, infecção, fome, cansaço, medo, barulho ou uma tarefa que ele não entende, como o banho. Sintomas da própria doença, como desconfiança, alucinações e ansiedade, também contribuem. Encontrar a causa é o primeiro passo do tratamento."
+    },
+    {
+      "question": "O que fazer quando a pessoa com Alzheimer fica agressiva?",
+      "answer": "Mantenha a calma, fale devagar e com frases curtas, evite discutir ou provar que ela está errada, acolha a emoção e redirecione para outra atividade. Afaste objetos perigosos e não tente contê-la à força. Se houver risco para alguém, procure atendimento de emergência."
+    },
+    {
+      "question": "O que é a síndrome do pôr do sol?",
+      "answer": "É a piora da confusão e da agitação no fim da tarde e à noite, comum na fase moderada do Alzheimer. Luz natural pela manhã, atividade durante o dia, ambiente iluminado ao entardecer e rotina previsível ajudam a reduzir os episódios."
+    },
+    {
+      "question": "Existe remédio para agressividade no Alzheimer?",
+      "answer": "Existem opções, usadas quando as medidas sem remédio não bastam: alguns antidepressivos, a trazodona e, em casos graves, antipsicóticos como a risperidona, sempre em dose baixa e por tempo curto, pelo risco aumentado de AVC e morte em idosos com demência. Calmantes benzodiazepínicos costumam piorar o quadro."
+    },
+    {
+      "question": "Agitação súbita no idoso pode ser outra coisa?",
+      "answer": "Pode ser delirium, uma confusão aguda causada por infecção, desidratação, remédio novo ou outro problema clínico. É uma emergência e pede avaliação médica no mesmo dia, sobretudo quando vem com sonolência ou confusão maior que a habitual."
+    }
+  ],
+  "remedios-para-alzheimer": [
+    {
+      "question": "Qual o melhor remédio para Alzheimer?",
+      "answer": "Depende da fase e do paciente. Donepezila, rivastigmina e galantamina têm eficácia semelhante nas fases leve e moderada, e a escolha considera efeitos colaterais, outras doenças e praticidade; a memantina entra nas fases mais avançadas, muitas vezes em associação. Os anticorpos novos são indicados apenas para casos iniciais com amiloide confirmado."
+    },
+    {
+      "question": "Remédio para Alzheimer cura a doença?",
+      "answer": "Não. Os remédios disponíveis ajudam a estabilizar memória, atenção e autonomia por um período, e os anticorpos mais novos desaceleram a progressão nas fases iniciais. Nenhum deles devolve o que já foi perdido nem interrompe a doença."
+    },
+    {
+      "question": "Quais os efeitos colaterais da donepezila?",
+      "answer": "Os mais comuns são náusea, diarreia, perda de apetite, cãibras, sonhos vívidos e insônia quando tomada à noite. Ela também pode reduzir a frequência cardíaca e causar tontura ou desmaio, por isso um eletrocardiograma antes do início é prudente."
+    },
+    {
+      "question": "O SUS fornece remédio para Alzheimer?",
+      "answer": "Sim. Pelo Componente Especializado da Assistência Farmacêutica, o SUS fornece donepezila, galantamina, rivastigmina, em cápsula, solução e adesivo, e memantina, mediante laudo médico, exames e documentos pedidos pela secretaria estadual de saúde."
+    },
+    {
+      "question": "O donanemabe (Kisunla) serve para qualquer paciente com Alzheimer?",
+      "answer": "Não. Ele é indicado para comprometimento cognitivo leve ou demência leve com acúmulo de amiloide confirmado por exame, e exige ressonâncias periódicas pelo risco de inchaço e pequenos sangramentos no cérebro. Nas fases moderada e avançada não há benefício demonstrado."
+    }
+  ],
+  "remedio-tarja-preta-receita-controlada": [
+    {
+      "question": "Qual a diferença entre tarja preta e tarja vermelha?",
+      "answer": "A tarja preta identifica remédios das listas A e B da Anvisa, com maior potencial de dependência, vendidos com notificação de receita amarela ou azul. A tarja vermelha vai nos demais remédios de prescrição; quando o remédio é controlado da lista C1, como antidepressivos e antipsicóticos, a farmácia retém uma via da receita de controle especial."
+    },
+    {
+      "question": "Quais remédios precisam de receita azul?",
+      "answer": "Os da lista B1, que na psiquiatria incluem benzodiazepínicos como clonazepam, alprazolam, diazepam, lorazepam e bromazepam, além do zolpidem, da zopiclona e da eszopiclona. A notificação azul vale por 30 dias e fica retida na farmácia."
+    },
+    {
+      "question": "Quais remédios precisam de receita amarela?",
+      "answer": "Na psiquiatria, principalmente os estimulantes usados no TDAH, como metilfenidato (Ritalina e Concerta) e lisdexanfetamina (Venvanse), que estão na lista A3. A notificação amarela vale por 30 dias e permite até 30 dias de tratamento."
+    },
+    {
+      "question": "Quetiapina é tarja preta?",
+      "answer": "Não. A quetiapina é um antipsicótico da lista C1, com tarja vermelha, vendido com receita de controle especial em duas vias. Mesmo assim, parar de uma vez pode causar rebote de insônia e outros sintomas, e a retirada deve ser planejada."
+    },
+    {
+      "question": "Receita de remédio controlado pode ser digital?",
+      "answer": "Pode. A receita de controle especial já podia ser eletrônica com assinatura digital, e desde 30 de setembro de 2026 as notificações azul e amarela também podem ser emitidas eletronicamente, por plataformas integradas ao sistema da Anvisa. A receita em papel continua válida."
+    }
+  ],
+  "remedio-bipolar-que-nao-engorda": [
+    {
+      "question": "Qual estabilizador de humor não engorda?",
+      "answer": "A lamotrigina é o estabilizador mais neutro em relação ao peso. Entre os antipsicóticos usados no transtorno bipolar, lurasidona e aripiprazol são os que menos engordam. A escolha depende também do tipo de episódio a prevenir, porque a lamotrigina protege pouco contra a mania."
+    },
+    {
+      "question": "O lítio engorda?",
+      "answer": "Pode causar ganho moderado em parte dos pacientes, ligado à sede, à retenção de líquidos e ao hipotireoidismo. Beber água em vez de bebidas calóricas e checar a tireoide reduzem o problema, e muitos pacientes usam lítio por anos sem ganho importante."
+    },
+    {
+      "question": "Quetiapina engorda?",
+      "answer": "Com frequência, sobretudo em doses mais altas, e também pode alterar glicose e colesterol. Por isso o acompanhamento inclui peso, cintura e exames de sangue. Em doses baixas, usadas para dormir, o risco metabólico continua existindo."
+    },
+    {
+      "question": "Depakote engorda?",
+      "answer": "O divalproato (Depakote) e o ácido valproico estão entre os remédios que mais engordam no transtorno bipolar, porque aumentam o apetite e a resistência à insulina. Além disso, não devem ser usados por mulheres que podem engravidar, salvo em situações excepcionais, pelo risco ao bebê."
+    },
+    {
+      "question": "Posso parar o remédio se engordar?",
+      "answer": "Não por conta própria. A interrupção brusca de estabilizadores e antipsicóticos aumenta muito o risco de nova crise. O ganho de peso é motivo legítimo para rever o tratamento com o médico, que pode ajustar a dose, trocar por outra opção ou associar estratégias para controlar o peso."
+    }
+  ],
+  "como-saber-se-tenho-tdah": [
+    {
+      "question": "Existe teste online para saber se tenho TDAH?",
+      "answer": "Existem questionários de triagem, como o ASRS, desenvolvido com a Organização Mundial da Saúde, que ajudam a decidir se vale investigar. Nenhum deles fecha diagnóstico, já que ansiedade, depressão e sono ruim também elevam a pontuação. O diagnóstico é clínico e depende da história desde a infância."
+    },
+    {
+      "question": "TDAH pode aparecer só na vida adulta?",
+      "answer": "Pelos critérios atuais, vários sintomas precisam estar presentes antes dos 12 anos, mesmo que só tenham sido percebidos mais tarde. É comum o diagnóstico chegar na vida adulta, quando as exigências superam a capacidade de compensar. Sintomas que surgem pela primeira vez depois de adulto pedem investigação de outras causas, como ansiedade, depressão, sono e uso de substâncias."
+    },
+    {
+      "question": "Avaliação neuropsicológica é obrigatória para diagnosticar TDAH?",
+      "answer": "Não. O diagnóstico é clínico. A avaliação neuropsicológica complementa a consulta: detalha atenção, memória e funções executivas, ajuda a planejar o tratamento e identifica dificuldades associadas. Um resultado normal no teste não exclui TDAH."
+    },
+    {
+      "question": "Qual a diferença entre TDAH e ansiedade?",
+      "answer": "Na ansiedade, a atenção é capturada por preocupações e melhora quando a ansiedade cede. No TDAH, a dificuldade existe desde a infância, aparece em vários contextos e persiste mesmo em fases tranquilas. Os dois quadros podem coexistir, e a avaliação precisa identificar cada um."
+    },
+    {
+      "question": "TDAH tem cura?",
+      "answer": "O TDAH tem tratamento eficaz, e parte das pessoas melhora com a maturidade, embora em muitos adultos os sintomas persistam. O tratamento reduz o prejuízo no trabalho, nos estudos e nas relações, e a necessidade de medicação é reavaliada ao longo do tempo."
+    }
+  ],
+  "escitalopram-cipralex-ansiedade": [
+    {
+      "question": "Escitalopram dá sono?",
+      "answer": "Pode dar sono em algumas pessoas e insônia em outras, principalmente nas primeiras semanas. Quando há sonolência, a tomada à noite costuma resolver; quando o sono piora, a tomada pela manhã. Se a sonolência persistir e atrapalhar o dia, vale conversar com o médico sobre ajuste de dose."
+    },
+    {
+      "question": "Escitalopram engorda?",
+      "answer": "Em geral pouco. Nos primeiros meses tende a ser neutro, e no uso prolongado parte dos pacientes ganha cerca de um a dois quilos. Ganhos maiores merecem investigação de sono, apetite, outras medicações e rotina antes de atribuir tudo ao remédio."
+    },
+    {
+      "question": "Quanto tempo o escitalopram demora para fazer efeito?",
+      "answer": "As primeiras melhoras costumam aparecer entre a segunda e a quarta semana, e o efeito completo se avalia entre seis e oito semanas. Nos transtornos de ansiedade e no TOC, o ganho pode continuar até o terceiro mês."
+    },
+    {
+      "question": "Posso beber álcool tomando escitalopram?",
+      "answer": "O melhor é evitar, principalmente nas primeiras semanas. O álcool piora a depressão e a ansiedade, soma sedação ao remédio e atrapalha a avaliação da resposta. Quem bebe com frequência deve contar isso ao médico, porque muda a escolha e o acompanhamento do tratamento."
+    },
+    {
+      "question": "Escitalopram vicia?",
+      "answer": "Não da forma como os benzodiazepínicos viciam, já que não gera fissura nem necessidade de doses crescentes. A interrupção brusca, porém, pode causar sintomas de descontinuação, como tontura e irritabilidade, e por isso a retirada é feita de forma gradual."
+    }
+  ],
+  "demencia-sinais-precoces": [
+    {
+      "question": "Quais são os primeiros sinais de Alzheimer?",
+      "answer": "Os mais típicos são esquecer conversas e fatos recentes sem conseguir recuperá-los com uma pista, repetir a mesma pergunta no mesmo dia, perder-se em trajetos conhecidos e ter dificuldade com dinheiro, contas e remédios. Mudanças de comportamento, como apatia e desconfiança, podem aparecer cedo."
+    },
+    {
+      "question": "Esquecimento é sempre sinal de Alzheimer?",
+      "answer": "Não. Lapsos que a pessoa reconhece e resolve com uma pista fazem parte do envelhecimento, e ansiedade, depressão, sono ruim, perda auditiva e alguns remédios também prejudicam a memória. Preocupa o esquecimento que se repete, avança e compromete a autonomia."
+    },
+    {
+      "question": "Qual exame detecta Alzheimer?",
+      "answer": "Nenhum exame isolado. O diagnóstico combina a história clínica com o relato da família, testes cognitivos, exames de sangue para descartar causas tratáveis e ressonância do crânio. Em casos selecionados, exames de líquor ou PET confirmam o acúmulo de amiloide, etapa exigida para os remédios mais novos."
+    },
+    {
+      "question": "Depressão pode parecer demência?",
+      "answer": "Pode. No idoso, a depressão às vezes se apresenta com lentidão, desinteresse e queixas intensas de memória, que melhoram com o tratamento. Ela também pode ser um sinal inicial de demência, e por isso a avaliação acompanha a evolução ao longo do tempo."
+    },
+    {
+      "question": "Qual médico procurar quando há suspeita de Alzheimer?",
+      "answer": "Psicogeriatra, neurologista ou geriatra. O psicogeriatra é o psiquiatra com formação em saúde mental do idoso e cuida também dos sintomas de comportamento, como agitação, apatia, depressão e alterações do sono, que costumam ser os mais difíceis para a família."
+    }
+  ],
+  "alprazolam-xanax-panico": [
+    {
+      "question": "Alprazolam vicia?",
+      "answer": "Pode viciar. O uso diário por mais de algumas semanas leva a tolerância e dependência física, e a interrupção brusca provoca ansiedade de rebote, insônia e tremores, com risco de convulsão em doses altas. Por isso o uso deve ser curto ou pontual, e a retirada, sempre gradual."
+    },
+    {
+      "question": "Quanto tempo dura o efeito do alprazolam?",
+      "answer": "O efeito começa em menos de uma hora e atinge o pico entre uma e duas horas. A sensação de alívio costuma durar poucas horas, e muitas pessoas sentem a ansiedade voltar antes da próxima dose. A versão de liberação prolongada, o Frontal XR, mantém o efeito ao longo do dia."
+    },
+    {
+      "question": "Alprazolam e clonazepam são a mesma coisa?",
+      "answer": "São da mesma classe, os benzodiazepínicos, e têm riscos parecidos. A principal diferença é a duração: o alprazolam age e sai do organismo rápido, enquanto o clonazepam tem meia-vida longa e efeito mais estável, o que facilita o uso por algumas semanas e a retirada gradual."
+    },
+    {
+      "question": "Posso tomar alprazolam e beber álcool?",
+      "answer": "Não. A combinação soma sedação, prejudica memória e coordenação e pode deprimir a respiração, risco que aumenta ainda mais com opioides. Mesmo pequenas quantidades de álcool mudam o efeito do remédio."
+    },
+    {
+      "question": "Alprazolam precisa de receita azul?",
+      "answer": "Sim. Ele está na lista B1 da Anvisa e só é vendido com Notificação de Receita B, de cor azul, retida na farmácia e válida por 30 dias. A caixa tem tarja preta."
+    }
+  ],
   "lamotrigina-transtorno-bipolar": [
     {
       "question": "Lamotrigina engorda?",

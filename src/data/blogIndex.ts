@@ -34,6 +34,130 @@ export interface BlogPostMeta {
 // o conteudo completo do blog no bundle de todas as paginas.
 export const blogIndex: BlogPostMeta[] = [
   {
+    "slug": "remedio-tarja-preta-quais-sao",
+    "tag": "Psicofarmacologia",
+    "title": "Remédio tarja preta: quais são, que receita exigem e se viciam mais",
+    "metaTitle": "Remédio tarja preta: quais são e que receita exigem",
+    "metaDescription": "Clonazepam, zolpidem e metilfenidato são tarja preta; quetiapina, pregabalina e antidepressivos, não. A receita de cada um e o que a tarja diz sobre vício.",
+    "excerpt": "Clonazepam, zolpidem e metilfenidato são tarja preta; quetiapina, pregabalina e antidepressivos têm tarja vermelha. O que cada lista da Portaria 344/98 exige de receita e por que a cor da caixa não mede sozinha o risco de dependência.",
+    "date": "09 Dez 2026",
+    "readTime": "7 min de leitura",
+    "keywords": [
+      "remédio tarja preta",
+      "quais são os remédios tarja preta",
+      "pregabalina é tarja preta",
+      "quetiapina é tarja preta",
+      "quetiapina é benzodiazepínico",
+      "zolpidem receita azul",
+      "receita azul e amarela",
+      "receita de controle especial",
+      "portaria 344 listas",
+      "tarja preta vicia"
+    ]
+  },
+  {
+    "slug": "depressao-no-idoso-sinais",
+    "tag": "Psicogeriatria",
+    "title": "Depressão no idoso: sinais que a família confunde com velhice ou demência",
+    "metaTitle": "Depressão no idoso: sintomas e como diferenciar",
+    "metaDescription": "Depressão no idoso costuma vir sem tristeza: apatia, queixas físicas, perda de peso e de memória. Como diferenciar de demência, o risco de suicídio e o tratamento.",
+    "excerpt": "No idoso, a depressão aparece mais como apatia, dores, perda de apetite, irritação e queixas de memória do que como choro. Como reconhecer, diferenciar de demência e tratar.",
+    "date": "09 Dez 2026",
+    "readTime": "8 min de leitura",
+    "keywords": [
+      "depressão no idoso sintomas",
+      "depressão em idoso ou demência",
+      "idoso desanimado o que pode ser",
+      "depressão na terceira idade",
+      "pseudodemência depressiva",
+      "suicídio em idosos",
+      "antidepressivo para idoso",
+      "psicoterapia para idosos",
+      "apatia no idoso"
+    ]
+  },
+  {
+    "slug": "agitacao-na-demencia-o-que-fazer",
+    "tag": "Psicogeriatria",
+    "title": "Agitação na demência: o que fazer quando o idoso fica agitado ou agressivo",
+    "metaTitle": "Agitação na demência: causas e o que fazer",
+    "metaDescription": "Idoso com demência agitado à noite ou agressivo: as causas a investigar antes do remédio, o manejo sem medicação e por que antipsicóticos pedem cautela.",
+    "excerpt": "Agitação e agressividade na demência costumam ter um gatilho, como dor, infecção, delirium, sono ruim ou um remédio novo. O que investigar, como manejar sem medicação e quando o remédio entra.",
+    "date": "09 Dez 2026",
+    "readTime": "9 min de leitura",
+    "keywords": [
+      "agitação na demência",
+      "idoso com demência agitado à noite o que fazer",
+      "agressividade no alzheimer",
+      "sintomas comportamentais e psicológicos da demência",
+      "idoso agitado o que fazer",
+      "delirium em idosos",
+      "antipsicótico em idoso com demência",
+      "quetiapina para idoso agitado",
+      "sundowning demência"
+    ]
+  },
+  {
+    "slug": "donepezila-para-que-serve",
+    "tag": "Psicogeriatria",
+    "title": "Donepezila: para que serve, efeitos colaterais e dose de 5 mg ou 10 mg",
+    "metaTitle": "Donepezila: para que serve, efeitos e dose de 5 ou 10 mg",
+    "metaDescription": "Donepezila trata os sintomas do Alzheimer em todas as fases. A diferença entre 5 e 10 mg, os efeitos colaterais, o que esperar e quando reavaliar o uso.",
+    "excerpt": "A donepezila trata os sintomas do Alzheimer com benefício real e modesto, avaliado em meses. A diferença entre 5 e 10 mg, os efeitos que pedem atenção no idoso e quando reavaliar.",
+    "date": "09 Dez 2026",
+    "readTime": "6 min de leitura",
+    "keywords": [
+      "donepezila para que serve",
+      "donepezila efeitos colaterais",
+      "donepezila 5 mg ou 10 mg",
+      "donepezila 10 mg",
+      "eranz para que serve",
+      "donepezila alzheimer",
+      "donepezila de manhã ou à noite",
+      "remédio para alzheimer"
+    ]
+  },
+  {
+    "slug": "memantina-para-que-serve",
+    "tag": "Psicogeriatria",
+    "title": "Memantina: para que serve, como tomar e a associação com donepezila",
+    "metaTitle": "Memantina: para que serve e uso com donepezila",
+    "metaDescription": "Memantina trata o Alzheimer moderado a grave. Como age, titulação semanal até 20 mg, associação com donepezila, efeitos colaterais e ajuste na doença renal.",
+    "excerpt": "A memantina age sobre o glutamato e entra no Alzheimer moderado a grave, sozinha ou com donepezila. O que os estudos mostram sobre a associação, a titulação e o ajuste renal.",
+    "date": "09 Dez 2026",
+    "readTime": "5 min de leitura",
+    "keywords": [
+      "memantina para que serve",
+      "memantina com donepezila",
+      "memantina 10 mg",
+      "memantina titulação",
+      "memantina efeitos colaterais",
+      "memantina insuficiência renal",
+      "memantina alzheimer moderado",
+      "ebix para que serve"
+    ]
+  },
+  {
+    "slug": "rivastigmina-adesivo-para-que-serve",
+    "tag": "Psicogeriatria",
+    "title": "Rivastigmina adesivo: para que serve, doses e cuidados com a pele",
+    "metaTitle": "Rivastigmina adesivo: para que serve, doses e uso",
+    "metaDescription": "Rivastigmina em adesivo trata Alzheimer e demência do Parkinson com menos náusea que a cápsula. Doses de 4,6, 9,5 e 13,3 mg, onde colar e cuidados com a pele.",
+    "excerpt": "O adesivo de rivastigmina entrega eficácia semelhante à da cápsula com bem menos náusea. Doses, rodízio do local, cuidados com a pele e o erro de uso que mais preocupa.",
+    "date": "09 Dez 2026",
+    "readTime": "6 min de leitura",
+    "keywords": [
+      "rivastigmina adesivo",
+      "rivastigmina para que serve",
+      "exelon patch",
+      "rivastigmina 9,5 mg",
+      "rivastigmina 4,6 mg",
+      "rivastigmina adesivo onde colar",
+      "rivastigmina parkinson",
+      "rivastigmina efeitos colaterais"
+    ]
+  },
+  {
     "slug": "lamotrigina-transtorno-bipolar",
     "tag": "Psicofarmacologia",
     "title": "Lamotrigina no transtorno bipolar: para que serve, titulação lenta e efeitos",
@@ -852,6 +976,7 @@ export const blogIndex: BlogPostMeta[] = [
     ],
     "excerpt": "O cérebro envelhecido funciona diferente: muda como sente, como responde à medicação e como adoece. A psicogeriatria existe para tratar essas diferenças.",
     "date": "15 Mar 2026",
+    "lastModified": "09 Dez 2026",
     "readTime": "7 min de leitura"
   },
   {
@@ -899,6 +1024,7 @@ export const blogIndex: BlogPostMeta[] = [
     "metaDescription": "Bipolares com ciclagem rápida alternam mania e depressão em dias. Padrão confundido com TAG, depressão maior ou borderline.",
     "excerpt": "Alguns pacientes bipolares alternam entre mania e depressão em dias ou horas, não em meses. Entenda esse padrão e por que ele costuma ser confundido com outros quadros.",
     "date": "28 Mar 2026",
+    "lastModified": "09 Dez 2026",
     "readTime": "7 min de leitura"
   },
   {

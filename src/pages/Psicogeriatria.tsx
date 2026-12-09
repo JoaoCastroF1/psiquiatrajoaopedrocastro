@@ -76,6 +76,22 @@ const readings = [
     slug: "demencia-sinais-precoces",
     title: "Sinais precoces de demência: quando o esquecimento deixa de ser normal",
   },
+  {
+    slug: "depressao-no-idoso-sinais",
+    title: "Depressão no idoso: sinais que a família confunde com velhice ou demência",
+  },
+  {
+    slug: "agitacao-na-demencia-o-que-fazer",
+    title: "Agitação na demência: o que fazer quando o idoso fica agitado ou agressivo",
+  },
+  {
+    slug: "donepezila-para-que-serve",
+    title: "Donepezila: para que serve, efeitos colaterais e dose de 5 mg ou 10 mg",
+  },
+  {
+    slug: "memantina-para-que-serve",
+    title: "Memantina: para que serve, como tomar e a associação com donepezila",
+  },
 ];
 
 const faqItems = [

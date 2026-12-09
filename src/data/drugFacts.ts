@@ -67,5 +67,38 @@ export const drugFacts: Record<string, DrugFacts> = {
     "weight": "Pode engordar, junto com aumento de apetite e inchaço nas pernas; o efeito depende da dose.",
     "dependence": "Há potencial de uso indevido, maior em quem tem histórico de dependência de álcool, opioides ou outras substâncias. A interrupção abrupta causa sintomas de retirada.",
     "prescription": "Receita de controle especial em duas vias (lista C1 da Portaria 344/98, RDC Anvisa 999/2025)."
+  },
+  "donepezila-para-que-serve": {
+    "name": "Donepezila",
+    "brand": "Eranz",
+    "drugClass": "Inibidor da acetilcolinesterase (anticolinesterásico)",
+    "uses": "Sintomas cognitivos e funcionais da doença de Alzheimer, nas fases leve, moderada e grave.",
+    "dose": "Começa com 5 mg uma vez ao dia e sobe para 10 mg após cerca de quatro semanas, se houver boa tolerância. A dose de 23 mg não trouxe benefício maior que a de 10 mg.",
+    "onset": "Benefício pequeno, avaliado ao longo de meses: os estudos mediram a resposta entre 12 e 26 semanas.",
+    "weight": "Pode emagrecer: em um ano, perda de pelo menos 4,5 kg foi mais frequente em quem iniciou anticolinesterásico (29% contra 23%).",
+    "dependence": "Não causa dependência. A retirada é decisão clínica, porque interromper pode piorar a cognição e o funcionamento.",
+    "prescription": "Receita de controle especial em duas vias (lista C1 da Portaria 344/98, RDC Anvisa 999/2025)."
+  },
+  "memantina-para-que-serve": {
+    "name": "Memantina",
+    "brand": "Ebix, Alois",
+    "drugClass": "Antagonista do receptor NMDA de glutamato",
+    "uses": "Doença de Alzheimer nas fases moderada e grave, sozinha ou associada a um inibidor da colinesterase. Na fase leve, não mostrou benefício.",
+    "dose": "Titulação de 5 mg por semana até 20 mg por dia a partir da quarta semana. Na insuficiência renal grave, a dose-alvo é 10 mg por dia.",
+    "onset": "Benefício pequeno, avaliado em meses: os estudos duraram em geral seis a sete meses.",
+    "weight": "Alteração de peso não aparece entre os efeitos relevantes nos estudos; os mais relatados são tontura e dor de cabeça.",
+    "dependence": "Não causa dependência. Não há estudos que orientem quando suspender; a decisão é feita na reavaliação periódica.",
+    "prescription": "Receita de controle especial em duas vias (lista C1 da Portaria 344/98, RDC Anvisa 999/2025)."
+  },
+  "rivastigmina-adesivo-para-que-serve": {
+    "name": "Rivastigmina",
+    "brand": "Exelon Patch (adesivo), Exelon (cápsulas)",
+    "drugClass": "Inibidor da acetilcolinesterase e da butirilcolinesterase (anticolinesterásico)",
+    "uses": "Sintomas cognitivos da doença de Alzheimer e da demência associada à doença de Parkinson.",
+    "dose": "Adesivo: começa com 4,6 mg/24 h e passa a 9,5 mg/24 h após quatro semanas; 13,3 mg/24 h é opção quando há piora com boa tolerância. Cápsula: até 12 mg por dia em duas tomadas, com titulação de cerca de 16 semanas.",
+    "onset": "Benefício pequeno, avaliado em meses: os estudos mediram a resposta entre 24 e 26 semanas.",
+    "weight": "Pode reduzir apetite e peso, sobretudo nas doses mais altas.",
+    "dependence": "Não causa dependência. Depois de mais de três dias sem uso, o reinício costuma ser pela dose inicial de 4,6 mg/24 h.",
+    "prescription": "Receita de controle especial em duas vias (lista C1 da Portaria 344/98, RDC Anvisa 999/2025)."
   }
 };

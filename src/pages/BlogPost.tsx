@@ -14,10 +14,15 @@ import { blogHubs } from "@/data/blogHubs";
 import { blogFaqs } from "@/data/blogFaqs";
 import PageHead from "@/components/PageHead";
 import { brDateToIso } from "@/lib/blogDates";
+import { isArticleTable, parseArticleTable } from "@/lib/articleTable";
 import jpAvatar from "@/assets/jp-portrait.webp";
 
-const WA_LINK =
-  "https://wa.me/5531991315958?text=Ol%C3%A1%2C%20vim%20do%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20consulta.";
+// A mensagem leva o título do artigo para cada contato chegar com a origem,
+// já que o Analytics não registra o conteúdo do link (ver whatsappTracking).
+const waLinkForArticle = (articleTitle: string) =>
+  `https://wa.me/5531991315958?text=${encodeURIComponent(
+    `Olá, vim do artigo "${articleTitle}" no seu site e gostaria de agendar uma consulta.`,
+  )}`;
 
 const SITE_URL = "https://www.drjoaopedrocastro.com.br";
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
@@ -245,6 +250,39 @@ const BlogPost = () => {
 
             <div className="space-y-6">
               {post.content.map((paragraph, i) => {
+                if (isArticleTable(paragraph)) {
+                  const table = parseArticleTable(paragraph);
+                  return (
+                    <div key={i} className="overflow-x-auto">
+                      <table className="w-full border-collapse font-body text-sm md:text-[15px] text-foreground/85 hyphens-auto md:hyphens-manual">
+                        <thead>
+                          <tr className="border-b border-border">
+                            {table.header.map((cell, c) => (
+                              <th
+                                key={c}
+                                scope="col"
+                                className="text-left font-medium text-foreground py-2.5 pr-3 md:pr-4 last:pr-0 align-bottom"
+                              >
+                                {cell}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {table.rows.map((row, r) => (
+                            <tr key={r} className="border-b border-border/60">
+                              {row.map((cell, c) => (
+                                <td key={c} className="py-2.5 pr-3 md:pr-4 last:pr-0 align-top leading-relaxed">
+                                  {renderInline(cell, `t${i}-${r}-${c}`)}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                }
                 if (paragraph.startsWith("### ")) {
                   return (
                     <h3
@@ -354,10 +392,10 @@ const BlogPost = () => {
                 Precisa de avaliação?
               </p>
               <p className="font-body text-sm text-muted-foreground mb-6 leading-relaxed">
-                Se você se identificou com o conteúdo deste artigo, agende uma consulta para uma avaliação personalizada.
+                Atendimento no consultório em Lourdes, Belo Horizonte, e por telemedicina em todo o Brasil. O agendamento é feito pelo WhatsApp.
               </p>
               <a
-                href={WA_LINK}
+                href={waLinkForArticle(post.metaTitle ?? post.title)}
                 data-cta="fim_do_artigo"
                 target="_blank"
                 rel="noopener noreferrer"

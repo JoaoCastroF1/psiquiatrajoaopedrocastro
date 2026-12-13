@@ -74,15 +74,15 @@ const readings = [
   },
   {
     slug: "demencia-sinais-precoces",
-    title: "Sinais precoces de demência: quando o esquecimento deixa de ser normal",
+    title: "Sinais de Alzheimer e de demência: quando o esquecimento deixa de ser normal",
   },
   {
     slug: "depressao-no-idoso-sinais",
     title: "Depressão no idoso: sinais que a família confunde com velhice ou demência",
   },
   {
-    slug: "agitacao-na-demencia-o-que-fazer",
-    title: "Agitação na demência: o que fazer quando o idoso fica agitado ou agressivo",
+    slug: "agitacao-agressividade-alzheimer",
+    title: "Agitação e agressividade no Alzheimer: causas e o que a família pode fazer",
   },
   {
     slug: "donepezila-para-que-serve",

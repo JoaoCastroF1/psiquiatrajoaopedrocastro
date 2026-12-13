@@ -121,7 +121,7 @@ export const blogReferences: Record<string, BlogReference[]> = {
       "doi": "10.1007/s40265-017-0700-x"
     }
   ],
-  "remedio-tarja-preta-quais-sao": [
+  "remedio-tarja-preta-receita-controlada": [
     {
       "citation": "Brunner E, Chen CA, Klein T, et al. Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits. J Gen Intern Med. 2025;40(12):2814-2859.",
       "pmid": "40526204",
@@ -170,7 +170,7 @@ export const blogReferences: Record<string, BlogReference[]> = {
       "doi": "10.1001/jamapsychiatry.2020.0164"
     }
   ],
-  "agitacao-na-demencia-o-que-fazer": [
+  "agitacao-agressividade-alzheimer": [
     {
       "citation": "Kales HC, Gitlin LN, Lyketsos CG. Assessment and management of behavioral and psychological symptoms of dementia. BMJ. 2015;350:h369.",
       "pmid": "25731881",
@@ -195,6 +195,11 @@ export const blogReferences: Record<string, BlogReference[]> = {
       "citation": "Maust DT, Kim HM, Seyfried LS, et al. Antipsychotics, other psychotropics, and the risk of death in patients with dementia: number needed to harm. JAMA Psychiatry. 2015;72(5):438-45.",
       "pmid": "25786075",
       "doi": "10.1001/jamapsychiatry.2014.3018"
+    },
+    {
+      "citation": "Watt JA, Goodarzi Z, Veroniki AA, et al. Comparative Efficacy of Interventions for Aggressive and Agitated Behaviors in Dementia: A Systematic Review and Network Meta-analysis. Ann Intern Med. 2019;171(9):633-642.",
+      "pmid": "31610547",
+      "doi": "10.7326/M19-0993"
     }
   ],
   "donepezila-para-que-serve": [

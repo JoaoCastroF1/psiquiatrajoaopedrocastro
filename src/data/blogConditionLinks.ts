@@ -53,6 +53,7 @@ const bySlug: Record<string, PageKey | null> = {
   "pregabalina-ansiedade-para-que-serve": "ansiedade",
   "quanto-tempo-demora-antidepressivo-fazer-efeito": "depressao",
   "quetiapina-guia-completo": "bipolaridade",
+  "remedio-bipolar-que-nao-engorda": "bipolaridade",
   "remedios-para-ansiedade-o-que-a-psiquiatria-usa": "ansiedade",
   "sertralina-antidepressivo-isrs": "depressao",
   "trazodona-guia-completo": "insonia",

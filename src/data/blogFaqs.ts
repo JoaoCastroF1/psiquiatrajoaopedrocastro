@@ -8,6 +8,198 @@ export interface BlogFaqItem {
 // Cada bloco vira uma secao visivel no artigo + schema FAQPage (JSON-LD),
 // o que ajuda featured snippets no Google e citacao por assistentes de IA.
 export const blogFaqs: Record<string, BlogFaqItem[]> = {
+  "agitacao-agressividade-alzheimer": [
+    {
+      "question": "Por que o idoso com Alzheimer fica agressivo?",
+      "answer": "Na maioria das vezes, por algo que ele não consegue explicar: dor, infecção, fome, cansaço, medo, barulho ou uma tarefa que ele não entende, como o banho. Sintomas da própria doença, como desconfiança, alucinações e ansiedade, também contribuem. Encontrar a causa é o primeiro passo do tratamento."
+    },
+    {
+      "question": "O que fazer quando a pessoa com Alzheimer fica agressiva?",
+      "answer": "Mantenha a calma, fale devagar e com frases curtas, evite discutir ou provar que ela está errada, acolha a emoção e redirecione para outra atividade. Afaste objetos perigosos e não tente contê-la à força. Se houver risco para alguém, procure atendimento de emergência."
+    },
+    {
+      "question": "O que é a síndrome do pôr do sol?",
+      "answer": "É a piora da confusão e da agitação no fim da tarde e à noite, comum na fase moderada do Alzheimer. Luz natural pela manhã, atividade durante o dia, ambiente iluminado ao entardecer e rotina previsível ajudam a reduzir os episódios."
+    },
+    {
+      "question": "Existe remédio para agressividade no Alzheimer?",
+      "answer": "Existem opções, usadas quando as medidas sem remédio não bastam: alguns antidepressivos, a trazodona e, em casos graves, antipsicóticos como a risperidona, sempre em dose baixa e por tempo curto, pelo risco aumentado de AVC e morte em idosos com demência. Calmantes benzodiazepínicos costumam piorar o quadro."
+    },
+    {
+      "question": "Agitação súbita no idoso pode ser outra coisa?",
+      "answer": "Pode ser delirium, uma confusão aguda causada por infecção, desidratação, remédio novo ou outro problema clínico. É uma emergência e pede avaliação médica no mesmo dia, sobretudo quando vem com sonolência ou confusão maior que a habitual."
+    },
+    {
+      "question": "Antipsicótico em idoso com demência é perigoso?",
+      "answer": "Tem risco real e precisa de indicação clara. Nos ensaios controlados reunidos em metanálise, a mortalidade com antipsicóticos atípicos foi de 3,5% contra 2,3% com placebo em dez a doze semanas, e há aumento de risco de AVC, sonolência e piora cognitiva. O uso fica reservado a psicose ou agressividade com risco para o paciente ou para outras pessoas, ou a casos em que as outras medidas falharam, sempre na menor dose eficaz, com prazo e reavaliação para tentar retirar."
+    },
+    {
+      "question": "Remédio para dormir resolve a agitação noturna na demência?",
+      "answer": "Pode piorar. Sedativos e hipnóticos, incluindo os benzodiazepínicos, estão entre os precipitantes conhecidos de confusão e delirium em quem tem demência, e num cérebro vulnerável uma única dose de remédio para dormir já pode desencadear um quadro confusional. O caminho começa por investigar dor e outras causas e por organizar o sono com rotina, atividade durante o dia e cochilos curtos. Se ainda assim houver indicação de medicação, a escolha é individual e feita por médico que conheça a lista completa de remédios do paciente."
+    }
+  ],
+  "remedios-para-alzheimer": [
+    {
+      "question": "Qual o melhor remédio para Alzheimer?",
+      "answer": "Depende da fase e do paciente. Donepezila, rivastigmina e galantamina têm eficácia semelhante nas fases leve e moderada, e a escolha considera efeitos colaterais, outras doenças e praticidade; a memantina entra nas fases mais avançadas, muitas vezes em associação. Os anticorpos novos são indicados apenas para casos iniciais com amiloide confirmado."
+    },
+    {
+      "question": "Remédio para Alzheimer cura a doença?",
+      "answer": "Não. Os remédios disponíveis ajudam a estabilizar memória, atenção e autonomia por um período, e os anticorpos mais novos desaceleram a progressão nas fases iniciais. Nenhum deles devolve o que já foi perdido nem interrompe a doença."
+    },
+    {
+      "question": "Quais os efeitos colaterais da donepezila?",
+      "answer": "Os mais comuns são náusea, diarreia, perda de apetite, cãibras, sonhos vívidos e insônia quando tomada à noite. Ela também pode reduzir a frequência cardíaca e causar tontura ou desmaio, por isso um eletrocardiograma antes do início é prudente."
+    },
+    {
+      "question": "O SUS fornece remédio para Alzheimer?",
+      "answer": "Sim. Pelo Componente Especializado da Assistência Farmacêutica, o SUS fornece donepezila, galantamina, rivastigmina, em cápsula, solução e adesivo, e memantina, mediante laudo médico, exames e documentos pedidos pela secretaria estadual de saúde."
+    },
+    {
+      "question": "O donanemabe (Kisunla) serve para qualquer paciente com Alzheimer?",
+      "answer": "Não. Ele é indicado para comprometimento cognitivo leve ou demência leve com acúmulo de amiloide confirmado por exame, e exige ressonâncias periódicas pelo risco de inchaço e pequenos sangramentos no cérebro. Nas fases moderada e avançada não há benefício demonstrado."
+    }
+  ],
+  "remedio-tarja-preta-receita-controlada": [
+    {
+      "question": "Qual a diferença entre tarja preta e tarja vermelha?",
+      "answer": "A tarja preta identifica remédios das listas A e B da Anvisa, com maior potencial de dependência, vendidos com notificação de receita amarela ou azul. A tarja vermelha vai nos demais remédios de prescrição; quando o remédio é controlado da lista C1, como antidepressivos e antipsicóticos, a farmácia retém uma via da receita de controle especial."
+    },
+    {
+      "question": "Quais remédios precisam de receita azul?",
+      "answer": "Os da lista B1, que na psiquiatria incluem benzodiazepínicos como clonazepam, alprazolam, diazepam, lorazepam e bromazepam, além do zolpidem, da zopiclona e da eszopiclona. A notificação azul vale por 30 dias e fica retida na farmácia."
+    },
+    {
+      "question": "Quais remédios precisam de receita amarela?",
+      "answer": "Na psiquiatria, principalmente os estimulantes usados no TDAH, como metilfenidato (Ritalina e Concerta) e lisdexanfetamina (Venvanse), que estão na lista A3. A notificação amarela vale por 30 dias e permite até 30 dias de tratamento."
+    },
+    {
+      "question": "Quetiapina é tarja preta? Ela é um benzodiazepínico?",
+      "answer": "Nenhuma das duas coisas. A quetiapina é um antipsicótico atípico da lista C1, com tarja vermelha, vendido com receita de controle especial em duas vias; os benzodiazepínicos, como clonazepam, alprazolam e diazepam, ficam na lista B1, com tarja preta e receita azul. Mesmo assim, parar a quetiapina de uma vez pode causar rebote de insônia e outros sintomas, e a retirada deve ser planejada."
+    },
+    {
+      "question": "Receita de remédio controlado pode ser digital?",
+      "answer": "Pode. A receita de controle especial já podia ser eletrônica com assinatura digital, e desde 30 de setembro de 2026 as notificações azul e amarela também podem ser emitidas eletronicamente, por plataformas integradas ao sistema da Anvisa. A receita em papel continua válida."
+    },
+    {
+      "question": "Zolpidem é tarja preta?",
+      "answer": "Sim. O zolpidem está na lista B1 e, desde 1º de agosto de 2024, qualquer dose exige notificação de receita azul; antes, as apresentações de até 10 mg eram vendidas com receita de controle especial. Ele age por mecanismo semelhante ao dos benzodiazepínicos e pode trazer riscos parecidos, o que inclui a necessidade de retirada gradual depois de uso contínuo."
+    },
+    {
+      "question": "Remédio tarja preta vicia mais do que tarja vermelha?",
+      "answer": "Nem sempre. A tarja reflete o grau de controle sanitário, pensado para conter desvio e uso indevido na população. O metilfenidato, da lista A3, não aumentou o risco posterior de abuso de substâncias em crianças com TDAH tratadas, segundo metanálise de 2013, enquanto a pregabalina, de tarja vermelha, tem uso indevido documentado. Nos benzodiazepínicos da B1, a dependência física é esperada com o uso regular e pede retirada gradual, combinada com o médico."
+    }
+  ],
+  "remedio-bipolar-que-nao-engorda": [
+    {
+      "question": "Qual estabilizador de humor não engorda?",
+      "answer": "A lamotrigina é o estabilizador mais neutro em relação ao peso. Entre os antipsicóticos usados no transtorno bipolar, lurasidona e aripiprazol são os que menos engordam. A escolha depende também do tipo de episódio a prevenir, porque a lamotrigina protege pouco contra a mania."
+    },
+    {
+      "question": "O lítio engorda?",
+      "answer": "Pode causar ganho moderado em parte dos pacientes, ligado à sede, à retenção de líquidos e ao hipotireoidismo. Beber água em vez de bebidas calóricas e checar a tireoide reduzem o problema, e muitos pacientes usam lítio por anos sem ganho importante."
+    },
+    {
+      "question": "Quetiapina engorda?",
+      "answer": "Com frequência, sobretudo em doses mais altas, e também pode alterar glicose e colesterol. Por isso o acompanhamento inclui peso, cintura e exames de sangue. Em doses baixas, usadas para dormir, o risco metabólico continua existindo."
+    },
+    {
+      "question": "Depakote engorda?",
+      "answer": "O divalproato (Depakote) e o ácido valproico estão entre os remédios que mais engordam no transtorno bipolar, porque aumentam o apetite e a resistência à insulina. Além disso, não devem ser usados por mulheres que podem engravidar, salvo em situações excepcionais, pelo risco ao bebê."
+    },
+    {
+      "question": "Posso parar o remédio se engordar?",
+      "answer": "Não por conta própria. A interrupção brusca de estabilizadores e antipsicóticos aumenta muito o risco de nova crise. O ganho de peso é motivo legítimo para rever o tratamento com o médico, que pode ajustar a dose, trocar por outra opção ou associar estratégias para controlar o peso."
+    }
+  ],
+  "como-saber-se-tenho-tdah": [
+    {
+      "question": "Existe teste online para saber se tenho TDAH?",
+      "answer": "Existem questionários de triagem, como o ASRS, desenvolvido com a Organização Mundial da Saúde, que ajudam a decidir se vale investigar. Nenhum deles fecha diagnóstico, já que ansiedade, depressão e sono ruim também elevam a pontuação. O diagnóstico é clínico e depende da história desde a infância."
+    },
+    {
+      "question": "TDAH pode aparecer só na vida adulta?",
+      "answer": "Pelos critérios atuais, vários sintomas precisam estar presentes antes dos 12 anos, mesmo que só tenham sido percebidos mais tarde. É comum o diagnóstico chegar na vida adulta, quando as exigências superam a capacidade de compensar. Sintomas que surgem pela primeira vez depois de adulto pedem investigação de outras causas, como ansiedade, depressão, sono e uso de substâncias."
+    },
+    {
+      "question": "Avaliação neuropsicológica é obrigatória para diagnosticar TDAH?",
+      "answer": "Não. O diagnóstico é clínico. A avaliação neuropsicológica complementa a consulta: detalha atenção, memória e funções executivas, ajuda a planejar o tratamento e identifica dificuldades associadas. Um resultado normal no teste não exclui TDAH."
+    },
+    {
+      "question": "Qual a diferença entre TDAH e ansiedade?",
+      "answer": "Na ansiedade, a atenção é capturada por preocupações e melhora quando a ansiedade cede. No TDAH, a dificuldade existe desde a infância, aparece em vários contextos e persiste mesmo em fases tranquilas. Os dois quadros podem coexistir, e a avaliação precisa identificar cada um."
+    },
+    {
+      "question": "TDAH tem cura?",
+      "answer": "O TDAH tem tratamento eficaz, e parte das pessoas melhora com a maturidade, embora em muitos adultos os sintomas persistam. O tratamento reduz o prejuízo no trabalho, nos estudos e nas relações, e a necessidade de medicação é reavaliada ao longo do tempo."
+    }
+  ],
+  "escitalopram-cipralex-ansiedade": [
+    {
+      "question": "Escitalopram dá sono?",
+      "answer": "Pode dar sono em algumas pessoas e insônia em outras, principalmente nas primeiras semanas. Quando há sonolência, a tomada à noite costuma resolver; quando o sono piora, a tomada pela manhã. Se a sonolência persistir e atrapalhar o dia, vale conversar com o médico sobre ajuste de dose."
+    },
+    {
+      "question": "Escitalopram engorda?",
+      "answer": "Em geral pouco. Nos primeiros meses tende a ser neutro, e no uso prolongado parte dos pacientes ganha cerca de um a dois quilos. Ganhos maiores merecem investigação de sono, apetite, outras medicações e rotina antes de atribuir tudo ao remédio."
+    },
+    {
+      "question": "Quanto tempo o escitalopram demora para fazer efeito?",
+      "answer": "As primeiras melhoras costumam aparecer entre a segunda e a quarta semana, e o efeito completo se avalia entre seis e oito semanas. Nos transtornos de ansiedade e no TOC, o ganho pode continuar até o terceiro mês."
+    },
+    {
+      "question": "Posso beber álcool tomando escitalopram?",
+      "answer": "O melhor é evitar, principalmente nas primeiras semanas. O álcool piora a depressão e a ansiedade, soma sedação ao remédio e atrapalha a avaliação da resposta. Quem bebe com frequência deve contar isso ao médico, porque muda a escolha e o acompanhamento do tratamento."
+    },
+    {
+      "question": "Escitalopram vicia?",
+      "answer": "Não da forma como os benzodiazepínicos viciam, já que não gera fissura nem necessidade de doses crescentes. A interrupção brusca, porém, pode causar sintomas de descontinuação, como tontura e irritabilidade, e por isso a retirada é feita de forma gradual."
+    }
+  ],
+  "demencia-sinais-precoces": [
+    {
+      "question": "Quais são os primeiros sinais de Alzheimer?",
+      "answer": "Os mais típicos são esquecer conversas e fatos recentes sem conseguir recuperá-los com uma pista, repetir a mesma pergunta no mesmo dia, perder-se em trajetos conhecidos e ter dificuldade com dinheiro, contas e remédios. Mudanças de comportamento, como apatia e desconfiança, podem aparecer cedo."
+    },
+    {
+      "question": "Esquecimento é sempre sinal de Alzheimer?",
+      "answer": "Não. Lapsos que a pessoa reconhece e resolve com uma pista fazem parte do envelhecimento, e ansiedade, depressão, sono ruim, perda auditiva e alguns remédios também prejudicam a memória. Preocupa o esquecimento que se repete, avança e compromete a autonomia."
+    },
+    {
+      "question": "Qual exame detecta Alzheimer?",
+      "answer": "Nenhum exame isolado. O diagnóstico combina a história clínica com o relato da família, testes cognitivos, exames de sangue para descartar causas tratáveis e ressonância do crânio. Em casos selecionados, exames de líquor ou PET confirmam o acúmulo de amiloide, etapa exigida para os remédios mais novos."
+    },
+    {
+      "question": "Depressão pode parecer demência?",
+      "answer": "Pode. No idoso, a depressão às vezes se apresenta com lentidão, desinteresse e queixas intensas de memória, que melhoram com o tratamento. Ela também pode ser um sinal inicial de demência, e por isso a avaliação acompanha a evolução ao longo do tempo."
+    },
+    {
+      "question": "Qual médico procurar quando há suspeita de Alzheimer?",
+      "answer": "Psicogeriatra, neurologista ou geriatra. O psicogeriatra é o psiquiatra com formação em saúde mental do idoso e cuida também dos sintomas de comportamento, como agitação, apatia, depressão e alterações do sono, que costumam ser os mais difíceis para a família."
+    }
+  ],
+  "alprazolam-xanax-panico": [
+    {
+      "question": "Alprazolam vicia?",
+      "answer": "Pode viciar. O uso diário por mais de algumas semanas leva a tolerância e dependência física, e a interrupção brusca provoca ansiedade de rebote, insônia e tremores, com risco de convulsão em doses altas. Por isso o uso deve ser curto ou pontual, e a retirada, sempre gradual."
+    },
+    {
+      "question": "Quanto tempo dura o efeito do alprazolam?",
+      "answer": "O efeito começa em menos de uma hora e atinge o pico entre uma e duas horas. A sensação de alívio costuma durar poucas horas, e muitas pessoas sentem a ansiedade voltar antes da próxima dose. A versão de liberação prolongada, o Frontal XR, mantém o efeito ao longo do dia."
+    },
+    {
+      "question": "Alprazolam e clonazepam são a mesma coisa?",
+      "answer": "São da mesma classe, os benzodiazepínicos, e têm riscos parecidos. A principal diferença é a duração: o alprazolam age e sai do organismo rápido, enquanto o clonazepam tem meia-vida longa e efeito mais estável, o que facilita o uso por algumas semanas e a retirada gradual."
+    },
+    {
+      "question": "Posso tomar alprazolam e beber álcool?",
+      "answer": "Não. A combinação soma sedação, prejudica memória e coordenação e pode deprimir a respiração, risco que aumenta ainda mais com opioides. Mesmo pequenas quantidades de álcool mudam o efeito do remédio."
+    },
+    {
+      "question": "Alprazolam precisa de receita azul?",
+      "answer": "Sim. Ele está na lista B1 da Anvisa e só é vendido com Notificação de Receita B, de cor azul, retida na farmácia e válida por 30 dias. A caixa tem tarja preta."
+    }
+  ],
   "lamotrigina-transtorno-bipolar": [
     {
       "question": "Lamotrigina engorda?",
@@ -690,28 +882,6 @@ export const blogFaqs: Record<string, BlogFaqItem[]> = {
       "answer": "Com redução gradual, nunca de uma vez. O esquema mais comum diminui 25 a 50 mg a cada uma ou duas semanas, ajustado à dose e ao tempo de uso, sempre com acompanhamento médico. A retirada funciona melhor quando vem junto de uma estratégia para a queixa que motivou a prescrição, seja insônia, ansiedade ou outro quadro, em vez de apenas esperar o sintoma de retirada passar."
     }
   ],
-  "remedio-tarja-preta-quais-sao": [
-    {
-      "question": "Pregabalina é tarja preta?",
-      "answer": "Não. A pregabalina está na lista C1 da Portaria 344/98, tem tarja vermelha e é vendida com receita de controle especial em duas vias, uma delas retida na farmácia. A tarja vermelha não significa ausência de risco: há relatos documentados de uso indevido em doses altas, sobretudo em pessoas com histórico de uso problemático de opioides, o que pede prescrição cuidadosa e acompanhamento."
-    },
-    {
-      "question": "Quetiapina é tarja preta? Ela é um benzodiazepínico?",
-      "answer": "Nenhuma das duas coisas. A quetiapina é um antipsicótico atípico, está na lista C1 da Portaria 344/98, tem tarja vermelha e exige receita de controle especial em duas vias. Os benzodiazepínicos, como clonazepam, alprazolam e diazepam, ficam na lista B1, com tarja preta e notificação de receita azul."
-    },
-    {
-      "question": "Qual a diferença entre receita amarela, azul e branca?",
-      "answer": "A amarela é a Notificação de Receita A, usada para a lista A3 (metilfenidato e lisdexanfetamina), e cobre até 30 dias de tratamento. A azul é a Notificação de Receita B, da lista B1 (benzodiazepínicos e hipnóticos como o zolpidem), e cobre até 60 dias. A chamada receita branca é a receita de controle especial em duas vias, da lista C1 (antidepressivos, antipsicóticos, lítio, pregabalina), que cobre até 60 dias, ou seis meses no caso de anticonvulsivantes. As três valem por 30 dias a partir da emissão, e quantidades maiores exigem justificativa do médico com diagnóstico ou CID."
-    },
-    {
-      "question": "Zolpidem é tarja preta?",
-      "answer": "Sim. O zolpidem está na lista B1 e, desde 1º de agosto de 2024, qualquer dose exige notificação de receita azul; antes, as apresentações de até 10 mg eram vendidas com receita de controle especial. Ele age por mecanismo semelhante ao dos benzodiazepínicos e pode trazer riscos parecidos, o que inclui a necessidade de retirada gradual depois de uso contínuo."
-    },
-    {
-      "question": "Remédio tarja preta vicia mais do que tarja vermelha?",
-      "answer": "Nem sempre. A tarja reflete o grau de controle sanitário, pensado para conter desvio e uso indevido na população. O metilfenidato, da lista A3, não aumentou o risco posterior de abuso de substâncias em crianças com TDAH tratadas, segundo metanálise de 2013, enquanto a pregabalina, de tarja vermelha, tem uso indevido documentado. Nos benzodiazepínicos da B1, a dependência física é esperada com o uso regular e pede retirada gradual, combinada com o médico."
-    }
-  ],
   "depressao-no-idoso-sinais": [
     {
       "question": "Quais são os sintomas de depressão no idoso?",
@@ -732,28 +902,6 @@ export const blogFaqs: Record<string, BlogFaqItem[]> = {
     {
       "question": "Depressão no idoso aumenta o risco de suicídio?",
       "answer": "Sim. A depressão está presente em cerca de 85% dos idosos que morrem por suicídio, e nessa idade as tentativas são mais letais: estima-se cerca de quatro tentativas para cada morte, contra até 200 entre adultos jovens. Idosos também falam menos sobre pensamentos suicidas. Qualquer menção a se matar, plano ou tentativa pede avaliação imediata; no Brasil, o CVV atende pelo 188, a qualquer hora."
-    }
-  ],
-  "agitacao-na-demencia-o-que-fazer": [
-    {
-      "question": "Por que o idoso com demência fica mais agitado à noite?",
-      "answer": "Raramente há uma causa única. Entram sono desorganizado por cochilos longos durante o dia, dor, desconfortos como bexiga cheia ou intestino preso, efeitos de remédios, falta de atividade durante o dia e mudanças de rotina. Quando a piora noturna é recente e se instalou em poucos dias, a primeira hipótese a afastar é delirium, muitas vezes desencadeado por infecção, desidratação ou medicação nova."
-    },
-    {
-      "question": "Remédio para dormir resolve a agitação noturna na demência?",
-      "answer": "Pode piorar. Sedativos e hipnóticos, incluindo os benzodiazepínicos, estão entre os precipitantes conhecidos de confusão e delirium em quem tem demência, e num cérebro vulnerável uma única dose de remédio para dormir já pode desencadear um quadro confusional. O caminho começa por investigar dor e outras causas e por organizar o sono com rotina, atividade durante o dia e cochilos curtos. Se ainda assim houver indicação de medicação, a escolha é individual e feita por médico que conheça a lista completa de remédios do paciente."
-    },
-    {
-      "question": "Antipsicótico em idoso com demência é perigoso?",
-      "answer": "Tem risco real e precisa de indicação clara. Nos ensaios controlados reunidos em metanálise, a mortalidade com antipsicóticos atípicos foi de 3,5% contra 2,3% com placebo em dez a doze semanas, e há aumento de risco de AVC, sonolência e piora cognitiva. O uso fica reservado a psicose ou agressividade com risco para o paciente ou para outras pessoas, ou a casos em que as outras medidas falharam, sempre na menor dose eficaz, com prazo e reavaliação para tentar retirar."
-    },
-    {
-      "question": "Agressividade no Alzheimer tem tratamento?",
-      "answer": "Tem. O primeiro passo é entender o contexto: em que situação a agressividade aparece (banho, troca de roupa, visitas, fim do dia), se há dor, infecção ou remédio novo, e como a pessoa está sendo abordada. Tratamento da dor e de doenças clínicas, ajustes na comunicação e na rotina e orientação ao cuidador resolvem parte dos casos. Quando a agressividade coloca alguém em risco, a medicação pode entrar mais cedo, como ponte, enquanto a causa é investigada."
-    },
-    {
-      "question": "Quando levar o idoso com demência agitado ao pronto-socorro?",
-      "answer": "Quando a mudança é brusca, em horas ou poucos dias, e vem com sonolência ou confusão que vai e volta, febre, falta de ar, queda com batida na cabeça, fraqueza de um lado do corpo, fala enrolada ou recusa de água e comida, ou quando a agitação coloca o idoso ou outras pessoas em risco. Esses sinais sugerem delirium ou outra emergência clínica, e a avaliação não deve esperar a próxima consulta."
     }
   ],
   "donepezila-para-que-serve": [

@@ -66,6 +66,7 @@ export const blogHubs: BlogHub[] = [
       "lamotrigina-transtorno-bipolar",
       "litio-sal-bipolar-gold-standard",
       "quetiapina-guia-completo",
+      "remedio-bipolar-que-nao-engorda",
     ],
     extraTitle: "Medicações",
   },

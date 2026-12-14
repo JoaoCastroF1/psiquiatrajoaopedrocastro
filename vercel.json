@@ -105,6 +105,16 @@
       "source": "/lamotrigina-transtorno-bipolar",
       "destination": "/blog/lamotrigina-transtorno-bipolar",
       "permanent": true
+    },
+    {
+      "source": "/blog/remedio-tarja-preta-quais-sao",
+      "destination": "/blog/remedio-tarja-preta-receita-controlada",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agitacao-na-demencia-o-que-fazer",
+      "destination": "/blog/agitacao-agressividade-alzheimer",
+      "permanent": true
     }
   ],
   "headers": [

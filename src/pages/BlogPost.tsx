@@ -1,19 +1,27 @@
 import { useParams, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import JsonLd from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogServiceLink from "@/components/BlogServiceLink";
+import BlogToc from "@/components/BlogToc";
+import BlogReferences from "@/components/BlogReferences";
+import DrugFactsCard from "@/components/DrugFactsCard";
 import NotFound from "@/pages/NotFound";
 import { blogPosts } from "@/data/blogPosts";
 import { blogHubs } from "@/data/blogHubs";
 import { blogFaqs } from "@/data/blogFaqs";
+import { blogReferences, doiUrl, pubmedUrl } from "@/data/blogReferences";
+import { drugFacts } from "@/data/drugFacts";
+import { servicePageFor } from "@/data/blogConditionLinks";
 import PageHead from "@/components/PageHead";
 import { brDateToIso } from "@/lib/blogDates";
+import { headingAnchors } from "@/lib/headingAnchors";
 import { isArticleTable, parseArticleTable } from "@/lib/articleTable";
 import jpAvatar from "@/assets/jp-portrait.webp";
 
@@ -99,6 +107,24 @@ const BlogPost = () => {
   const description = post.metaDescription ?? post.excerpt;
   const readTime = post.readTime ?? computeReadTime(post.content);
   const faq = blogFaqs[post.slug];
+  const refs = blogReferences[post.slug];
+  const facts = drugFacts[post.slug];
+  const servicePage = servicePageFor(post);
+  const reviewedDate = post.lastModified ?? post.date;
+  const wasUpdated = Boolean(post.lastModified && post.lastModified !== post.date);
+
+  // Índice só para posts com 4+ seções; ficha e índice entram após a abertura.
+  const anchors = headingAnchors(post.content);
+  const anchorIdByIndex = new Map(anchors.map((a) => [a.index, a.id]));
+  const tocItems =
+    anchors.length >= 4
+      ? [
+          ...anchors.map(({ id, text }) => ({ id, text })),
+          ...(faq && faq.length > 0 ? [{ id: "perguntas-frequentes", text: "Perguntas frequentes" }] : []),
+          ...(refs && refs.length > 0 ? [{ id: "referencias", text: "Referências" }] : []),
+        ]
+      : [];
+  const introIndex = post.content.findIndex((p) => !p.startsWith("#"));
 
   const articleJsonLd = {
     "@context": "https://schema.org",
@@ -158,6 +184,34 @@ const BlogPost = () => {
       "@type": "SpeakableSpecification",
       cssSelector: [".article-speakable-intro", ".article-speakable-title"],
     },
+    lastReviewed: modifiedIso,
+    reviewedBy: {
+      "@type": "Person",
+      name: AUTHOR_NAME,
+      url: AUTHOR_URL,
+      jobTitle: "Psiquiatra e Psicogeriatra",
+    },
+    ...(refs && refs.length > 0
+      ? {
+          citation: refs.map((r) => ({
+            "@type": "ScholarlyArticle",
+            name: r.citation,
+            url: doiUrl(r.doi),
+            sameAs: pubmedUrl(r.pmid),
+          })),
+        }
+      : {}),
+    ...(facts
+      ? {
+          about: {
+            "@type": "Drug",
+            name: facts.name,
+            ...(facts.brand ? { alternateName: facts.brand } : {}),
+            drugClass: { "@type": "DrugClass", name: facts.drugClass },
+            prescriptionStatus: "https://schema.org/PrescriptionOnly",
+          },
+        }
+      : {}),
   };
 
   const faqJsonLd =
@@ -176,6 +230,85 @@ const BlogPost = () => {
           })),
         }
       : null;
+
+  const renderBlock = (paragraph: string, i: number) => {
+    if (isArticleTable(paragraph)) {
+      const table = parseArticleTable(paragraph);
+      return (
+        <div key={i} className="overflow-x-auto">
+          <table className="w-full border-collapse font-body text-sm md:text-[15px] text-foreground/85 hyphens-auto md:hyphens-manual">
+            <thead>
+              <tr className="border-b border-border">
+                {table.header.map((cell, c) => (
+                  <th
+                    key={c}
+                    scope="col"
+                    className="text-left font-medium text-foreground py-2.5 pr-3 md:pr-4 last:pr-0 align-bottom"
+                  >
+                    {cell}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {table.rows.map((row, r) => (
+                <tr key={r} className="border-b border-border/60">
+                  {row.map((cell, c) => (
+                    <td key={c} className="py-2.5 pr-3 md:pr-4 last:pr-0 align-top leading-relaxed">
+                      {renderInline(cell, `t${i}-${r}-${c}`)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    }
+    if (paragraph.startsWith("### ")) {
+      return (
+        <h3
+          key={i}
+          className="font-display text-lg md:text-xl font-medium text-foreground leading-snug pt-4 mb-0.5"
+        >
+          {paragraph.slice(4)}
+        </h3>
+      );
+    }
+    if (paragraph.startsWith("## ")) {
+      return (
+        <h2
+          key={i}
+          id={anchorIdByIndex.get(i)}
+          className="font-display text-2xl md:text-[1.75rem] font-normal text-foreground leading-tight pt-6 mb-1 scroll-mt-28"
+        >
+          {paragraph.slice(3)}
+        </h2>
+      );
+    }
+    if (i === 0) {
+      const [firstSentence, rest] = splitFirstSentence(paragraph);
+      return (
+        <p
+          key={i}
+          className="font-body text-base md:text-[17px] text-foreground/85 leading-[1.85]"
+        >
+          <span className="article-speakable-intro">
+            {renderInline(firstSentence, `p${i}-fs`)}
+          </span>
+          {rest && <> {renderInline(rest, `p${i}-rest`)}</>}
+        </p>
+      );
+    }
+    return (
+      <p
+        key={i}
+        className="font-body text-base md:text-[17px] text-foreground/85 leading-[1.85]"
+      >
+        {renderInline(paragraph, `p${i}`)}
+      </p>
+    );
+  };
 
   return (
     <div className="min-h-screen">
@@ -236,7 +369,13 @@ const BlogPost = () => {
             </h1>
 
             <p className="font-body text-sm text-muted-foreground mb-12">
-              <time dateTime={publishedIso}>{post.date}</time> · Por{" "}
+              <time dateTime={publishedIso}>{post.date}</time>
+              {wasUpdated && (
+                <>
+                  {" "}· Atualizado em <time dateTime={modifiedIso}>{post.lastModified}</time>
+                </>
+              )}{" "}
+              · Por{" "}
               <Link
                 to="/atuacao"
                 className="underline decoration-border underline-offset-2 hover:text-foreground transition-colors"
@@ -246,91 +385,30 @@ const BlogPost = () => {
               <span className="block mt-1 text-[11px] uppercase tracking-[0.15em] text-muted-foreground/70">
                 Psiquiatra · Psicogeriatra · CRM-MG 83920 · RQE 62148 / 66521
               </span>
+              <span className="block mt-1 text-xs text-muted-foreground/80">
+                Revisão médica: Dr. João Pedro Castro, em {reviewedDate}
+              </span>
             </p>
 
             <div className="space-y-6">
               {post.content.map((paragraph, i) => {
-                if (isArticleTable(paragraph)) {
-                  const table = parseArticleTable(paragraph);
-                  return (
-                    <div key={i} className="overflow-x-auto">
-                      <table className="w-full border-collapse font-body text-sm md:text-[15px] text-foreground/85 hyphens-auto md:hyphens-manual">
-                        <thead>
-                          <tr className="border-b border-border">
-                            {table.header.map((cell, c) => (
-                              <th
-                                key={c}
-                                scope="col"
-                                className="text-left font-medium text-foreground py-2.5 pr-3 md:pr-4 last:pr-0 align-bottom"
-                              >
-                                {cell}
-                              </th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {table.rows.map((row, r) => (
-                            <tr key={r} className="border-b border-border/60">
-                              {row.map((cell, c) => (
-                                <td key={c} className="py-2.5 pr-3 md:pr-4 last:pr-0 align-top leading-relaxed">
-                                  {renderInline(cell, `t${i}-${r}-${c}`)}
-                                </td>
-                              ))}
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  );
-                }
-                if (paragraph.startsWith("### ")) {
-                  return (
-                    <h3
-                      key={i}
-                      className="font-display text-lg md:text-xl font-medium text-foreground leading-snug pt-4 mb-0.5"
-                    >
-                      {paragraph.slice(4)}
-                    </h3>
-                  );
-                }
-                if (paragraph.startsWith("## ")) {
-                  return (
-                    <h2
-                      key={i}
-                      className="font-display text-2xl md:text-[1.75rem] font-normal text-foreground leading-tight pt-6 mb-1"
-                    >
-                      {paragraph.slice(3)}
-                    </h2>
-                  );
-                }
-                if (i === 0) {
-                  const [firstSentence, rest] = splitFirstSentence(paragraph);
-                  return (
-                    <p
-                      key={i}
-                      className="font-body text-base md:text-[17px] text-foreground/85 leading-[1.85]"
-                    >
-                      <span className="article-speakable-intro">
-                        {renderInline(firstSentence, `p${i}-fs`)}
-                      </span>
-                      {rest && <> {renderInline(rest, `p${i}-rest`)}</>}
-                    </p>
-                  );
-                }
+                const block = renderBlock(paragraph, i);
+                if (i !== introIndex || (!facts && tocItems.length === 0)) return block;
                 return (
-                  <p
-                    key={i}
-                    className="font-body text-base md:text-[17px] text-foreground/85 leading-[1.85]"
-                  >
-                    {renderInline(paragraph, `p${i}`)}
-                  </p>
+                  <Fragment key={i}>
+                    {block}
+                    {facts && <DrugFactsCard facts={facts} />}
+                    {tocItems.length > 0 && <BlogToc items={tocItems} />}
+                  </Fragment>
                 );
               })}
             </div>
 
+            {servicePage && <BlogServiceLink page={servicePage} />}
+
             {/* FAQ (schema FAQPage) */}
             {faq && faq.length > 0 && (
-              <section className="mt-16 pt-10 border-t border-border">
+              <section id="perguntas-frequentes" className="mt-16 pt-10 border-t border-border scroll-mt-28">
                 <h2 className="font-display text-2xl md:text-[1.75rem] font-normal text-foreground leading-tight mb-8">
                   Perguntas frequentes
                 </h2>
@@ -349,6 +427,7 @@ const BlogPost = () => {
               </section>
             )}
 
+            {refs && refs.length > 0 && <BlogReferences refs={refs} />}
             {/* Author bio for E-E-A-T */}
             <aside className="mt-16 pt-10 border-t border-border">
               <p className="font-body text-[11px] uppercase tracking-[0.2em] text-muted-foreground mb-5">

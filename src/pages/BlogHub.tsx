@@ -17,7 +17,10 @@ const BlogHub = () => {
 
   if (!hub) return <NotFound />;
 
-  const posts = blogIndex.filter((p) => hub.tags.includes(p.tag));
+  const extraSlugs = hub.extraSlugs ?? [];
+  const posts = blogIndex.filter(
+    (p) => hub.tags.includes(p.tag) || extraSlugs.includes(p.slug),
+  );
   const hubUrl = `https://www.drjoaopedrocastro.com.br/blog/tema/${hub.slug}`;
 
   const hubJsonLd = {
@@ -39,10 +42,12 @@ const BlogHub = () => {
 
   // Group by tag for sections
   const grouped = hub.tags.reduce<Record<string, typeof posts>>((acc, tag) => {
-    const tagPosts = posts.filter((p) => p.tag === tag);
+    const tagPosts = posts.filter((p) => p.tag === tag && !extraSlugs.includes(p.slug));
     if (tagPosts.length > 0) acc[tag] = tagPosts;
     return acc;
   }, {});
+  const extraPosts = posts.filter((p) => extraSlugs.includes(p.slug));
+  if (extraPosts.length > 0) grouped[hub.extraTitle ?? "Leituras relacionadas"] = extraPosts;
 
   const otherHubs = blogHubs.filter((h) => h.slug !== hub.slug);
 
